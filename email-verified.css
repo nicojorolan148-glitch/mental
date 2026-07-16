@@ -1,0 +1,438 @@
+/*==================================================
+    EMAIL VERIFIED
+    LCC BAIS WELLNESS PORTAL
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html,
+body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:#021d11;
+    cursor:none;
+}
+
+/*==============================
+BACKGROUND
+==============================*/
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+
+    background:
+    radial-gradient(circle at top left,#1aff7a25,transparent 45%),
+    radial-gradient(circle at bottom right,#00ff9930,transparent 45%),
+    linear-gradient(135deg,#042814,#01130b);
+}
+
+/* Glow */
+
+.background-glow{
+
+    position:absolute;
+
+    width:900px;
+    height:900px;
+
+    border-radius:50%;
+
+    background:radial-gradient(#22ff8850,transparent 70%);
+
+    filter:blur(90px);
+
+    animation:pulse 5s ease-in-out infinite;
+
+}
+
+/*==============================
+CARD
+==============================*/
+
+.container{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:2;
+
+}
+
+.card{
+
+    width:90%;
+    max-width:700px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:28px;
+
+    backdrop-filter:blur(18px);
+
+    padding:60px;
+
+    text-align:center;
+
+    box-shadow:
+    0 0 50px rgba(0,255,128,.15);
+
+}
+
+/*==============================
+ICON
+==============================*/
+
+.success-icon{
+
+    font-size:110px;
+
+    color:#62ff9d;
+
+    margin-bottom:25px;
+
+    text-shadow:
+    0 0 25px #62ff9d,
+    0 0 60px #62ff9d;
+
+    animation:bounce 2s infinite;
+
+}
+
+/*==============================
+TEXT
+==============================*/
+
+h1{
+
+    color:white;
+
+    font-size:52px;
+
+    font-weight:800;
+
+    margin-bottom:20px;
+
+}
+
+p{
+
+    color:#d9ffe8;
+
+    font-size:20px;
+
+    line-height:1.9;
+
+    margin-bottom:45px;
+
+}
+
+/*==============================
+BUTTON
+==============================*/
+
+.continue-btn{
+
+    border:none;
+
+    outline:none;
+
+    cursor:none;
+
+    width:100%;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    background:linear-gradient(90deg,#67ff9f,#22e37c);
+
+    color:#021d11;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    transition:.35s;
+
+    box-shadow:
+    0 0 30px rgba(0,255,128,.35);
+
+}
+
+.continue-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 0 45px rgba(0,255,128,.65);
+
+}
+
+.continue-btn i{
+
+    margin-right:12px;
+
+}
+
+/*==============================
+ANIMATION
+==============================*/
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(.95);
+
+        opacity:.6;
+
+    }
+
+    50%{
+
+        transform:scale(1.1);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:scale(.95);
+
+        opacity:.6;
+
+    }
+
+}
+
+@keyframes bounce{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+}
+
+/*==============================
+MOBILE
+==============================*/
+
+@media(max-width:768px){
+
+.card{
+
+padding:35px 25px;
+
+}
+
+.success-icon{
+
+font-size:80px;
+
+}
+
+h1{
+
+font-size:38px;
+
+}
+
+p{
+
+font-size:17px;
+
+}
+
+.continue-btn{
+
+font-size:18px;
+
+}
+
+}
+/*==============================
+FLOATING PARTICLES
+==============================*/
+
+.particle{
+    position:fixed;
+    pointer-events:none;
+}
+
+@keyframes float{
+
+    from{
+
+        transform:translateY(20px);
+        opacity:0;
+
+    }
+
+    20%{
+
+        opacity:1;
+
+    }
+
+    80%{
+
+        opacity:.6;
+
+    }
+
+    to{
+
+        transform:translateY(-120vh);
+        opacity:0;
+
+    }
+
+}
+/*====================================
+        CUSTOM CURSOR
+====================================*/
+
+.cursor{
+    width:12px;
+    height:12px;
+    background:#74ff9c;
+    border-radius:50%;
+    position:fixed;
+    pointer-events:none;
+    z-index:999999;
+    transform:translate(-50%,-50%);
+    box-shadow:0 0 15px #74ff9c;
+}
+
+.cursor-trail{
+    width:32px;
+    height:32px;
+    border:2px solid rgba(116,255,156,.6);
+    border-radius:50%;
+    position:fixed;
+    pointer-events:none;
+    z-index:999998;
+    transform:translate(-50%,-50%);
+    transition:width .2s,height .2s;
+}
+
+.cursor.active{
+    transform:translate(-50%,-50%) scale(1.4);
+}
+
+.cursor-trail.active{
+    width:42px;
+    height:42px;
+}
+/* =========================================
+SMOOTH PAGE REVEAL FIX
+========================================= */
+
+
+.navbar,
+.back-button,
+.forgot-section,
+.footer,
+.ambient-light,
+.glow-orbs{
+
+    opacity:0;
+
+    transform:translateY(25px);
+
+    transition:
+
+    opacity 1s ease,
+
+    transform 1s ease;
+
+}
+
+
+
+body.page-ready .navbar,
+body.page-ready .back-button,
+body.page-ready .forgot-section,
+body.page-ready .footer,
+body.page-ready .ambient-light,
+body.page-ready .glow-orbs{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+
+/* Card smooth entrance */
+
+.forgot-card{
+
+    opacity:0;
+
+    transform:
+
+    translateY(35px)
+
+    scale(.97);
+
+
+    transition:
+
+    opacity 1s ease,
+
+    transform 1s ease;
+
+}
+
+
+
+body.page-ready .forgot-card{
+
+
+    opacity:1;
+
+
+    transform:
+
+    translateY(0)
+
+    scale(1);
+
+
+}
+
+
+
+/* Success card */
+
+.success-card{
+
+    transition:
+
+    .8s ease;
+
+}

@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>LCC Bais Student Wellness Portal</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--==============================
+CUSTOM CURSOR
+===============================-->
+
+<div class="cursor"></div>
+
+<div class="cursor-trail"></div>
+
+<div class="mouse-glow"></div>
+
+<!--==============================
+BACKGROUND EFFECTS
+===============================-->
+
+<div class="background-glow glow1"></div>
+
+<div class="background-glow glow2"></div>
+
+<div class="background-glow glow3"></div>
+
+<div class="particles">
+
+<span></span><span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span><span></span>
+
+</div>
+
+<div class="floating-leaves">
+
+<i class="fa-solid fa-leaf"></i>
+<i class="fa-solid fa-leaf"></i>
+<i class="fa-solid fa-leaf"></i>
+<i class="fa-solid fa-leaf"></i>
+<i class="fa-solid fa-leaf"></i>
+<i class="fa-solid fa-leaf"></i>
+
+</div>
+
+<!--==============================
+MENU BUTTON
+===============================-->
+
+<button
+class="menu-btn"
+id="menuBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+<div
+class="overlay"
+id="overlay"></div>
+
+<!--==============================
+SIDEBAR
+===============================-->
+
+<aside
+class="sidebar"
+id="sidebar">
+
+<div class="sidebar-top">
+
+<div class="logo-box">
+
+<img
+src="aboutlogo/lcc logo.jpg"
+alt="LCC Logo"
+class="school-logo">
+
+<h2>
+
+LCC BAIS
+
+</h2>
+
+<p>
+
+Student Wellness Portal
+
+</p>
+
+</div>
+
+<nav class="sidebar-nav">
+
+<button class="nav-btn active">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Dashboard</span>
+
+</button>
+
+<button class="nav-btn">
+
+<i class="fa-regular fa-face-smile"></i>
+
+<span>Mood Tracker</span>
+
+</button>
+
+<button class="nav-btn">
+
+<i class="fa-regular fa-user"></i>
+
+<span>My Profile</span>
+
+</button>
+
+<button class="nav-btn">
+
+<i class="fa-regular fa-calendar-check"></i>
+
+<span>Counseling Appointment</span>
+
+</button>
+
+<button class="nav-btn">
+
+<i class="fa-regular fa-note-sticky"></i>
+
+<span>Personal Journal</span>
+
+</button>
+
+<button class="nav-btn">
+
+<i class="fa-solid fa-gear"></i>
+
+<span>Settings</span>
+
+</button>
+
+<button class="nav-btn logout">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+<span>Logout</span>
+
+</button>
+
+</nav>
+
+</div>
+
+<div class="sidebar-bottom">
+
+<div class="theme-box">
+
+<h3>
+
+
+
+<div class="wellness-card">
+
+🌿
+
+<h3>
+
+Take care of your mind
+as much as you take
+care of your body.
+
+</h3>
+
+</div>
+
+</div>
+
+</aside>
+
+<!--==============================
+MAIN CONTENT
+===============================-->
+
+<main class="main-content">
+
+<header class="dashboard-header">
+
+<div class="welcome">
+
+<h1 id="greeting">
+
+Good Afternoon,
+Nico! 👋
+
+</h1>
+
+<p>
+
+Welcome back to your safe space.
+
+</p>
+
+</div>
+
+<div class="header-right">
+
+<div class="date-card">
+
+<div class="emoji">
+
+📅
+
+</div>
+
+<div>
+
+<h3 id="currentDate">
+
+Loading...
+
+</h3>
+
+<p id="currentTime">
+
+Loading...
+
+</p>
+
+</div>
+
+</div>
+
+<div class="profile-card">
+
+<div class="avatar">
+
+👨‍🎓
+
+</div>
+
+<div>
+
+<h3 id="studentName">
+
+Loading...
+
+</h3>
+
+<p id="studentCourse">
+
+Student
+
+</p>
+
+</div>
+
+<i class="fa-solid fa-chevron-down"></i>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ==========================
+PART 2 STARTS HERE
+=========================== -->
+<!--==================================
+HERO BANNER
+===================================-->
+
+<section class="hero-banner">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <h2>
+
+            You are not alone.
+
+        </h2>
+
+        <p>
+
+            It's okay to not be okay sometimes.
+
+        </p>
+
+        <p>
+
+            We are here for you.
+
+        </p>
+
+        <button
+        class="hero-btn"
+        id="heroButton">
+
+            💚 You Matter
+
+        </button>
+
+    </div>
+
+</section>
+
+<!--==================================
+MAIN CARDS
+===================================-->
+
+<section class="dashboard-grid">
+
+    <!-- Mood Tracker -->
+
+    <div class="glass-card mood-card">
+
+        <div class="card-header">
+
+            <h2>
+
+                😊 Mood Tracker
+
+            </h2>
+
+            <a href="#">
+
+                View History
+
+            </a>
+
+        </div>
+
+        <p>
+
+            How are you feeling today?
+
+        </p>
+
+        <div class="mood-grid">
+
+            <button class="mood-btn" data-mood="Very Happy">
+
+                <span class="emoji">😁</span>
+
+                <small>Very Happy</small>
+
+            </button>
+
+            <button class="mood-btn" data-mood="Happy">
+
+                <span class="emoji">🙂</span>
+
+                <small>Happy</small>
+
+            </button>
+
+            <button class="mood-btn" data-mood="Neutral">
+
+                <span class="emoji">😐</span>
+
+                <small>Neutral</small>
+
+            </button>
+
+            <button class="mood-btn" data-mood="Sad">
+
+                <span class="emoji">😔</span>
+
+                <small>Sad</small>
+
+            </button>
+
+            <button class="mood-btn" data-mood="Very Sad">
+
+                <span class="emoji">😭</span>
+
+                <small>Very Sad</small>
+
+            </button>
+
+        </div>
+
+        <button
+        id="recordMood"
+        class="record-btn">
+
+            ✍ Record My Mood
+
+        </button>
+
+    </div>
+
+    <!-- Appointment -->
+
+    <div class="glass-card appointment-card">
+
+        <div class="appointment-top">
+
+            <h2>
+
+                📅 Counseling Appointment
+
+            </h2>
+
+            <p>
+
+                No upcoming appointment.
+
+            </p>
+
+        </div>
+
+        <img
+
+        src="aboutlogo/appointment gif.gif"
+
+        alt="LCC Logo"
+
+        class="appointment-logo">
+
+        <button
+
+        id="appointmentBtn"
+
+        class="appointment-btn">
+
+            Book Appointment
+
+        </button>
+
+    </div>
+
+</section>
+
+<!--==================================
+FEATURE CARDS
+===================================-->
+
+<section class="feature-grid">
+
+    <div
+
+    id="profileCard"
+
+    class="feature-card">
+
+        <div class="feature-icon">
+
+            👤
+
+        </div>
+
+        <h3>
+
+            My Profile
+
+        </h3>
+
+        <p>
+
+            View and update your personal information.
+
+        </p>
+
+    </div>
+
+    <div
+
+    id="journalCard"
+
+    class="feature-card">
+
+        <div class="feature-icon">
+
+            📖
+
+        </div>
+
+        <h3>
+
+            Personal Journal
+
+        </h3>
+
+        <p>
+
+            Record your thoughts and daily reflections.
+
+        </p>
+
+    </div>
+
+    <div
+
+    id="settingsCard"
+
+    class="feature-card">
+
+        <div class="feature-icon">
+
+            ⚙️
+
+        </div>
+
+        <h3>
+
+            Settings
+
+        </h3>
+
+        <p>
+
+            Change theme, account and security settings.
+
+        </p>
+
+    </div>
+
+    <div class="quote-card">
+
+    <div class="quote-icon">
+
+        🌿
+
+    </div>
+
+    <h3 id="quoteCategory">
+
+        💚 Wellness
+
+    </h3>
+
+    <p id="dailyQuote">
+
+        Small steps every day create big changes.
+
+    </p>
+
+</div>
+
+
+</section>
+
+<!-- ==========================
+PART 3 STARTS HERE
+=========================== -->
+<!--==================================
+FOOTER
+===================================-->
+
+<footer class="dashboard-footer">
+
+    <div class="footer-left">
+
+        <i class="fa-solid fa-shield-heart"></i>
+
+        <span>
+
+            Your privacy matters. All information is encrypted and protected.
+
+        </span>
+
+    </div>
+
+    <div class="footer-center">
+
+        🌿 LCC Bais Student Wellness Portal © 2026
+
+    </div>
+
+</footer>
+
+</main>
+
+<div id="loader" class="loader">
+
+    <div class="loader-card">
+
+        <img
+        src="aboutlogo/lcc logo.jpg"
+        class="loader-logo"
+        alt="LCC Logo">
+
+        <h1>
+
+            LCC BAIS
+
+        </h1>
+
+        <h3>
+
+            Student Wellness Portal
+
+        </h3>
+
+        <p>
+
+            Preparing your wellness space...
+
+        </p>
+
+        <div class="progress-bar">
+
+            <div class="progress-fill"></div>
+
+        </div>
+
+        <small>
+
+            Please wait...
+
+        </small>
+
+    </div>
+
+</div>
+
+<!--==================================
+FLOATING PARTICLES
+===================================-->
+
+<div class="sparkles">
+
+<span></span><span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span><span></span>
+
+</div>
+
+<!--==================================
+FLOATING LEAVES
+===================================-->
+
+<div class="floating-leaves">
+
+<i class="fa-solid fa-leaf"></i>
+<i class="fa-solid fa-leaf"></i>
+<i class="fa-solid fa-leaf"></i>
+<i class="fa-solid fa-leaf"></i>
+<i class="fa-solid fa-leaf"></i>
+<i class="fa-solid fa-leaf"></i>
+<i class="fa-solid fa-leaf"></i>
+<i class="fa-solid fa-leaf"></i>
+
+</div>
+
+<!--==================================
+BACKGROUND GLOW
+===================================-->
+
+<div class="background-glow glow1"></div>
+
+<div class="background-glow glow2"></div>
+
+<div class="background-glow glow3"></div>
+
+<!--==================================
+AMBIENT LIGHTS
+===================================-->
+
+<div class="ambient-light">
+
+<div class="light light1"></div>
+
+<div class="light light2"></div>
+
+<div class="light light3"></div>
+
+</div>
+
+<!--==================================
+SCRIPTS
+===================================-->
+
+<script type="module" src="dashboard.js"></script>
+
+</body>

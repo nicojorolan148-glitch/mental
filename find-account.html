@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Find Account | LCC BAIS Student Wellness Portal</title>
+
+    <meta name="theme-color" content="#07150d">
+
+    <link rel="stylesheet" href="find-account.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!--=========================================
+        CUSTOM CURSOR
+    ==========================================-->
+
+    <div class="cursor"></div>
+    <div class="cursor-ring"></div>
+
+    <!--=========================================
+        PREMIUM BACKGROUND
+    ==========================================-->
+
+    <div class="background">
+
+        <div class="gradient gradient-one"></div>
+        <div class="gradient gradient-two"></div>
+        <div class="gradient gradient-three"></div>
+
+        <div class="noise-layer"></div>
+
+    </div>
+
+    <div id="particles"></div>
+
+    <div class="leaves"></div>
+
+    <!--=========================================
+        PAGE LOADER
+    ==========================================-->
+
+    <div id="pageLoader">
+
+        <div class="loader-card">
+
+            <div class="loader-circle">
+
+                <div class="loader-ring ring-one"></div>
+                <div class="loader-ring ring-two"></div>
+                <div class="loader-ring ring-three"></div>
+
+                <img src="aboutlogo/lcc logo.jpg"
+                    class="loader-logo"
+                    alt="LCC Logo">
+
+            </div>
+
+            <span class="loader-badge">
+
+                Student Recovery Portal
+
+            </span>
+
+            <h2>
+
+                Finding Your Student Account
+
+            </h2>
+
+            <p id="loadingText">
+
+                Establishing a secure connection...
+
+            </p>
+
+            <div class="loader-progress">
+
+                <div class="loader-progress-bar">
+
+                    <div class="loader-progress-light"></div>
+
+                </div>
+
+            </div>
+
+            <div class="loader-bottom">
+
+                <span class="loader-percent">
+
+                    0%
+
+                </span>
+
+                <span class="loader-status">
+
+                    Please wait...
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!--=========================================
+        HEADER
+    ==========================================-->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <img src="aboutlogo/lcc logo.jpg"
+                class="nav-logo"
+                alt="LCC Logo">
+
+            <div>
+
+                <h2>
+
+                    LCC BAIS
+
+                </h2>
+
+                <p>
+
+                    Student Wellness Portal
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <nav>
+
+            <a href="student-login.html"
+                id="backButton"
+                class="back-button">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                <span>
+
+                    Back to Login
+
+                </span>
+
+            </a>
+
+        </nav>
+
+    </header>
+
+    <!--=========================================
+        MAIN
+    ==========================================-->
+
+    <main class="find-section">
+
+        <div class="find-container">
+
+            <!--=========================================
+                HERO PANEL
+            ==========================================-->
+
+            <section class="hero-panel">
+
+                <div class="hero-left">
+
+                    <div class="hero-tag">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        <span>
+
+                            Secure Student Verification
+
+                        </span>
+
+                    </div>
+
+                    <h1>
+
+                        Find Your
+                        <span>Student Account</span>
+
+                    </h1>
+
+                    <p>
+
+                        Search the official
+                        <strong>LCC BAIS Student Database</strong>
+                        using your Student ID or your registered
+                        Full Name. Once verified, you can securely
+                        continue with password recovery.
+
+                    </p>
+
+                    <div class="hero-features">
+
+                        <div class="feature">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <span>
+
+                                Encrypted Search
+
+                            </span>
+
+                        </div>
+
+                        <div class="feature">
+
+                            <i class="fa-solid fa-user-check"></i>
+
+                            <span>
+
+                                Verified Records
+
+                            </span>
+
+                        </div>
+
+                        <div class="feature">
+
+                            <i class="fa-solid fa-key"></i>
+
+                            <span>
+
+                                Secure Recovery
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-right">
+
+                    <div class="hero-circle">
+
+                        <div class="circle-glow"></div>
+
+                        <img src="aboutlogo/lcc logo.jpg"
+                            class="hero-logo"
+                            alt="LCC Logo">
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!--=========================================
+                SEARCH CARD
+            ==========================================-->
+
+            <section class="find-card">
+
+                <div class="card-glow"></div>
+
+                <div class="card-header">
+
+                    <span class="card-badge">
+
+                        Account Finder
+
+                    </span>
+
+                    <h2>
+
+                        Search Your Registered Account
+
+                    </h2>
+
+                    <p>
+
+                        Choose your preferred search method below.
+
+                    </p>
+
+                </div>
+
+                <!-- Continue in HTML PART 2 -->
+                                 <!--=========================================
+                    SEARCH METHOD
+                ==========================================-->
+
+                <div class="search-method">
+
+                    <button
+                        type="button"
+                        id="studentIdBtn"
+                        class="method-btn active">
+
+                        <i class="fa-solid fa-id-card"></i>
+
+                        <div>
+
+                            <strong>Student ID</strong>
+
+                            <small>
+                                Search using your ID number
+                            </small>
+
+                        </div>
+
+                    </button>
+
+                    <button
+                        type="button"
+                        id="fullNameBtn"
+                        class="method-btn">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        <div>
+
+                            <strong>Full Name</strong>
+
+                            <small>
+                                Search using your registered name
+                            </small>
+
+                        </div>
+
+                    </button>
+
+                </div>
+
+                <!--=========================================
+                    SEARCH FORM
+                ==========================================-->
+
+                <form
+                    id="findAccountForm"
+                    autocomplete="off">
+
+                    <!-- Floating Input -->
+
+                    <div class="input-group">
+
+                        <div class="input-box">
+
+                            <i
+                                id="searchIcon"
+                                class="fa-solid fa-id-card"></i>
+
+                            <input
+                                type="text"
+                                id="searchInput"
+                                placeholder=" "
+                                required>
+
+                            <label
+                                id="searchLabel"
+                                for="searchInput">
+
+                                Student ID
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Premium Helper Card -->
+
+                    <div class="helper-card">
+
+                        <div class="helper-icon">
+
+                            <i class="fa-solid fa-lightbulb"></i>
+
+                        </div>
+
+                        <div class="helper-content">
+
+                            <h3>
+
+                                Having trouble finding your account?
+
+                            </h3>
+
+                            <p>
+
+                                If you don't remember your
+                                <strong>Student ID</strong>,
+                                simply switch to
+                                <strong>Full Name</strong>
+                                and enter the complete name
+                                used during your registration.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Security Notice -->
+
+                    <div class="security-banner">
+
+                        <div class="security-icon">
+
+                            <i class="fa-solid fa-shield-check"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h4>
+
+                                Secure Student Verification
+
+                            </h4>
+
+                            <p>
+
+                                Your information is encrypted
+                                during every search and is
+                                accessed only from the official
+                                LCC BAIS Student Database.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Status Message -->
+
+                    <div
+                        id="message"
+                        class="message">
+
+                    </div>
+
+                    <!-- Search Button -->
+
+                    <button
+                        type="submit"
+                        class="search-btn">
+
+                        <span class="btn-glow"></span>
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <span>
+
+                            Find My Account
+
+                        </span>
+
+                    </button>
+
+                </form>
+
+                <!--=========================================
+                    RESULT CARD
+                ==========================================-->
+
+                <section
+                    id="resultCard"
+                    class="result-card">
+
+                    <div class="result-top">
+
+                        <div class="success-icon">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span class="success-badge">
+
+                                VERIFIED ACCOUNT
+
+                            </span>
+
+                            <h2>
+
+                                Student Account Found
+
+                            </h2>
+
+                            <p>
+
+                                Your information has been
+                                successfully verified.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Continue in HTML PART 3 -->
+                                         <!--=========================================
+                        ACCOUNT INFORMATION
+                    ==========================================-->
+
+                    <div class="account-grid">
+
+                        <div class="info-card">
+
+                            <span class="info-label">
+                                Student Name
+                            </span>
+
+                            <div
+                                id="studentName"
+                                class="info-value">
+
+                                -
+
+                            </div>
+
+                        </div>
+
+                        <div class="info-card">
+
+                            <span class="info-label">
+                                Student ID
+                            </span>
+
+                            <div
+                                id="studentID"
+                                class="info-value">
+
+                                -
+
+                            </div>
+
+                        </div>
+
+                        <div class="info-card">
+
+                            <span class="info-label">
+                                Course
+                            </span>
+
+                            <div
+                                id="studentCourse"
+                                class="info-value">
+
+                                -
+
+                            </div>
+
+                        </div>
+
+                        <div class="info-card">
+
+                            <span class="info-label">
+                                Year Level
+                            </span>
+
+                            <div
+                                id="studentYear"
+                                class="info-value">
+
+                                -
+
+                            </div>
+
+                        </div>
+
+                        <div class="info-card full-width">
+
+                            <span class="info-label">
+                                Registered Email
+                            </span>
+
+                            <div
+                                id="studentEmail"
+                                class="info-value">
+
+                                -
+
+                            </div>
+
+                        </div>
+
+                        <div class="info-card full-width">
+
+                            <span class="info-label">
+                                Account Status
+                            </span>
+
+                            <div
+                                id="studentStatus"
+                                class="status verified">
+
+                                Verified
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!--=========================================
+                        SECURITY NOTICE
+                    ==========================================-->
+
+                    <div class="verification-card">
+
+                        <div class="verification-icon">
+
+                            <i class="fa-solid fa-shield-halved"></i>
+
+                        </div>
+
+                        <div class="verification-content">
+
+                            <h3>
+
+                                Identity Successfully Verified
+
+                            </h3>
+
+                            <p>
+
+                                We found a matching record in the
+                                official LCC BAIS Student Database.
+                                You may now continue with password
+                                recovery using your verified account.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!--=========================================
+                        ACTION BUTTONS
+                    ==========================================-->
+
+                    <div class="result-actions">
+
+                        <a
+                            href="#"
+                            id="forgotPasswordBtn"
+                            class="action-btn primary">
+
+                            <i class="fa-solid fa-key"></i>
+
+                            <span>
+
+                                Recover Password
+
+                            </span>
+
+                        </a>
+
+                        <a
+                            href="student-login.html"
+                            class="action-btn secondary">
+
+                            <i class="fa-solid fa-arrow-left"></i>
+
+                            <span>
+
+                                Return to Login
+
+                            </span>
+
+                        </a>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <!--=========================================
+        PREMIUM FOOTER
+    ==========================================-->
+
+    <footer class="footer">
+
+        <div class="footer-glow"></div>
+
+        <div class="footer-content">
+
+            <img
+                src="aboutlogo/lcc logo.jpg"
+                class="footer-logo"
+                alt="LCC Logo">
+
+            <h2>
+
+                LCC BAIS Student Wellness Portal
+
+            </h2>
+
+            <p>
+
+                Safe • Secure • Private • Trusted
+
+            </p>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-links">
+
+                <a href="student-login.html">
+
+                    Student Login
+
+                </a>
+
+                <span>•</span>
+
+                <a href="#">
+
+                    Privacy Policy
+
+                </a>
+
+                <span>•</span>
+
+                <a href="#">
+
+                    Help Center
+
+                </a>
+
+            </div>
+
+            <p class="footer-copy">
+
+                © 2026 LCC BAIS Student Wellness Portal
+
+                <br>
+
+                All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!--=========================================
+        RETURN LOADER
+    ==========================================-->
+
+    <div
+        id="returnLoader"
+        class="return-loader">
+
+        <div class="return-card">
+
+            <div class="return-circle">
+
+                <div class="return-ring ring-one"></div>
+                <div class="return-ring ring-two"></div>
+                <div class="return-ring ring-three"></div>
+
+                <img
+                    src="aboutlogo/lcc logo.jpg"
+                    class="return-logo"
+                    alt="LCC Logo">
+
+            </div>
+
+            <h2>
+
+                Returning to Login
+
+            </h2>
+
+            <p>
+
+                Preparing the Student Login Portal...
+
+            </p>
+
+            <div class="return-progress">
+
+                <div class="return-progress-bar"></div>
+
+            </div>
+
+            <span class="return-status">
+
+                Please wait...
+
+            </span>
+
+        </div>
+
+    </div>
+
+    <!--=========================================
+        PAGE TRANSITION
+    ==========================================-->
+
+    <div class="page-transition"></div>
+
+    <!--=========================================
+        AMBIENT LIGHTS
+    ==========================================-->
+
+    <div class="ambient ambient-left"></div>
+    <div class="ambient ambient-right"></div>
+    <div class="ambient ambient-center"></div>
+
+    <!--=========================================
+        FLOATING GLOW ORBS
+    ==========================================-->
+
+    <div class="glow-orbs">
+
+        <span class="orb orb1"></span>
+        <span class="orb orb2"></span>
+        <span class="orb orb3"></span>
+        <span class="orb orb4"></span>
+        <span class="orb orb5"></span>
+
+    </div>
+
+    <!--=========================================
+        JAVASCRIPT
+    ==========================================-->
+
+    <script src="find-account.js"></script>
+
+</body>
+
+</html>

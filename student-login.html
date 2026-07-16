@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LCC BAIS Student Wellness Portal</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="student-login.css">
+
+</head>
+
+<body>
+
+<!--==========================================
+PREMIUM PAGE LOADER
+===========================================-->
+
+<div id="pageLoader">
+
+    <div class="loader-background"></div>
+
+    <div class="loader-particles"></div>
+
+    <div class="loader-card">
+
+        <div class="logo-ring ring1"></div>
+        <div class="logo-ring ring2"></div>
+
+        <img
+            src="aboutlogo/lcc logo.jpg"
+            alt="LCC Logo"
+            class="loader-logo">
+
+        <h1>
+
+            LCC BAIS
+
+        </h1>
+
+        <h2>
+
+            Student Wellness Portal
+
+        </h2>
+
+        <p id="loadingStatus">
+
+            Initializing Student Portal...
+
+        </p>
+
+        <div class="loader-bar">
+
+            <div
+                class="loader-progress">
+
+            </div>
+
+        </div>
+
+        <div class="loader-percent">
+
+            <span id="loadingPercent">
+
+                0%
+
+            </span>
+
+        </div>
+
+        <div class="loader-steps">
+
+    <div class="loader-step completed">
+        <span class="step-icon">
+            <i class="fa-solid fa-shield-heart"></i>
+        </span>
+        <span class="step-text">Initializing System</span>
+    </div>
+
+    <div class="loader-step completed">
+        <span class="step-icon">
+            <i class="fa-solid fa-cloud"></i>
+        </span>
+        <span class="step-text">Connecting Firebase</span>
+    </div>
+
+    <div class="loader-step active">
+        <span class="step-icon">
+            <i class="fa-solid fa-user-graduate"></i>
+        </span>
+        <span class="step-text">Preparing Student Portal</span>
+    </div>
+
+    <div class="loader-step">
+        <span class="step-icon">
+            <i class="fa-solid fa-circle-check"></i>
+        </span>
+        <span class="step-text">Almost Ready</span>
+    </div>
+
+</div>
+
+<p class="loader-tagline">
+
+    🌿 Your Wellness. Our Priority.
+
+</p>
+
+    </div>
+
+</div>
+
+<!--==========================================
+CUSTOM CURSOR
+===========================================-->
+
+<div class="cursor"></div>
+<div class="cursor-trail"></div>
+
+<!--==========================================
+BACKGROUND EFFECTS
+===========================================-->
+
+<div class="background-effects">
+
+    <div class="glow glow1"></div>
+    <div class="glow glow2"></div>
+    <div class="glow glow3"></div>
+
+    <div id="particles"></div>
+
+</div>
+
+<!--==========================================
+FLOATING LEAVES
+===========================================-->
+
+<div class="leaf leaf1"></div>
+<div class="leaf leaf2"></div>
+<div class="leaf leaf3"></div>
+<div class="leaf leaf4"></div>
+<div class="leaf leaf5"></div>
+
+<!--==========================================
+NAVIGATION
+===========================================-->
+
+<header class="navbar">
+
+    <div class="nav-logo">
+
+        <img
+            src="aboutlogo/lcc logo.jpg"
+            alt="LCC Logo">
+
+        <div>
+
+            <h2>LCC BAIS</h2>
+
+            <span>Student Wellness Portal</span>
+
+        </div>
+
+    </div>
+
+    <nav>
+
+        <a href="#hero">Home</a>
+        <a href="#features">Features</a>
+        <a href="#loginSection">Login</a>
+
+        <a href="index.html"
+           class="nav-home">
+
+            <i class="fas fa-house"></i>
+
+            Homepage
+
+        </a>
+
+    </nav>
+
+</header>
+
+<!--==========================================
+HERO SECTION
+===========================================-->
+
+<section
+id="hero"
+class="hero-section">
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+
+    <img
+        src="aboutlogo/lcc logo.jpg"
+        class="hero-logo"
+        alt="LCC Logo">
+
+    <h1>
+
+        Welcome Back
+
+        <span>
+
+            Student
+
+        </span>
+
+    </h1>
+
+    <p>
+
+        Access your secure wellness portal to manage
+        counseling appointments, monitor your emotional
+        wellness, write private journals, and receive
+        guidance from the LCC BAIS Guidance Office.
+
+    </p>
+
+    <div class="hero-buttons">
+
+        <button
+            id="getStarted"
+            class="hero-btn">
+
+            <i class="fas fa-arrow-down"></i>
+
+            Student Login
+
+        </button>
+
+        <a
+            href="index.html"
+            class="hero-outline">
+
+            <i class="fas fa-house"></i>
+
+            Back to Homepage
+
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+<!--==========================================
+FEATURES SECTION
+===========================================-->
+
+<section
+id="features"
+class="about-section">
+
+<div class="section-title">
+
+<h2>
+
+Why Choose Our Wellness Portal?
+
+</h2>
+
+<p>
+
+A modern student wellness platform built to
+support your emotional, academic, and personal
+well-being.
+
+</p>
+
+</div>
+
+<div class="about-grid">
+<!-- FEATURE 1 -->
+
+<div class="about-card">
+
+    <div class="about-icon">
+
+        <i class="fas fa-calendar-check"></i>
+
+    </div>
+
+    <h3>
+
+        Counseling Appointment
+
+    </h3>
+
+    <p>
+
+        Schedule confidential appointments
+        with the Guidance Office anytime,
+        anywhere.
+
+    </p>
+
+</div>
+
+<!-- FEATURE 2 -->
+
+<div class="about-card">
+
+    <div class="about-icon">
+
+        <i class="fas fa-heart"></i>
+
+    </div>
+
+    <h3>
+
+        Daily Mood Tracker
+
+    </h3>
+
+    <p>
+
+        Monitor your emotional wellness
+        every day and understand your
+        personal growth.
+
+    </p>
+
+</div>
+
+<!-- FEATURE 3 -->
+
+<div class="about-card">
+
+    <div class="about-icon">
+
+        <i class="fas fa-book-open"></i>
+
+    </div>
+
+    <h3>
+
+        Personal Journal
+
+    </h3>
+
+    <p>
+
+        Keep your thoughts safe inside
+        your own private wellness journal.
+
+    </p>
+
+</div>
+
+<!-- FEATURE 4 -->
+
+<div class="about-card">
+
+    <div class="about-icon">
+
+        <i class="fas fa-user-shield"></i>
+
+    </div>
+
+    <h3>
+
+        Secure & Confidential
+
+    </h3>
+
+    <p>
+
+        Your information is encrypted
+        and protected with secure
+        authentication.
+
+    </p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==========================================
+LOGIN SECTION
+===========================================-->
+
+<section
+id="loginSection"
+class="login-section">
+
+<div class="login-container">
+
+<div class="login-header">
+
+<img
+src="aboutlogo/lcc logo.jpg"
+class="login-logo"
+alt="LCC Logo">
+
+<h2>
+
+Student Login
+
+</h2>
+
+<p>
+
+Sign in to continue your wellness journey.
+
+</p>
+
+</div>
+
+<form
+id="loginForm">
+
+<!-- EMAIL -->
+
+<div class="input-box">
+
+<i class="fas fa-envelope"></i>
+
+<input
+
+type="email"
+
+id="email"
+
+placeholder="Student Email"
+
+autocomplete="email"
+
+required>
+
+</div>
+
+<!-- PASSWORD -->
+
+<div class="input-box">
+
+<i class="fas fa-lock"></i>
+
+<input
+
+type="password"
+
+id="password"
+
+placeholder="Password"
+
+required>
+
+<button
+
+type="button"
+
+id="togglePassword"
+
+class="toggle-password">
+
+<i class="fas fa-eye"></i>
+
+</button>
+
+</div>
+
+<!-- OPTIONS -->
+
+<div class="login-options">
+
+<label class="remember">
+
+<input type="checkbox">
+
+<span>
+
+Remember Me
+
+</span>
+
+</label>
+
+<a
+href="forgot-password.html"
+id="forgotPassword">
+
+Forgot Password?
+
+</a>
+
+</div>
+
+<!-- LOGIN -->
+
+<button
+
+type="submit"
+
+class="login-btn">
+
+<i class="fas fa-right-to-bracket"></i>
+
+Login
+
+</button>
+
+<div class="divider">
+
+<span>
+
+OR
+
+</span>
+
+</div>
+
+<!-- GUEST -->
+
+<button
+
+type="button"
+
+id="guestMode"
+
+class="guest-btn">
+
+<i class="fas fa-user"></i>
+
+Guest Access
+
+</button>
+
+<!-- FIND ACCOUNT -->
+
+<button
+
+type="button"
+
+id="findAccount"
+
+class="find-btn">
+
+<i class="fas fa-magnifying-glass"></i>
+
+Find My Account
+
+</button>
+
+<!-- CREATE ACCOUNT -->
+
+<button
+
+type="button"
+
+id="createAccount"
+
+class="create-btn">
+
+<i class="fas fa-user-plus"></i>
+
+Create Account
+
+</button>
+
+<div
+
+id="loginMessage"
+
+class="login-message">
+
+</div>
+
+</form>
+
+</div>
+
+</section>
+<!--==========================================
+DAILY INSPIRATION
+===========================================-->
+
+<section class="quote-section">
+
+    <div class="quote-card">
+
+        <i class="fas fa-seedling"></i>
+
+        <h2>
+
+            Every Day is a New Beginning
+
+        </h2>
+
+        <p>
+
+            "Come to me, all who are weary and burdened,
+            and I will give you rest."
+
+        </p>
+
+        <span>
+
+            Matthew 11:28
+
+        </span>
+
+    </div>
+
+</section>
+
+<!--==========================================
+FOOTER
+===========================================-->
+
+<footer class="portal-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-logo">
+
+            <img
+                src="aboutlogo/lcc logo.jpg"
+                alt="LCC Logo">
+
+            <div>
+
+                <h3>
+
+                    LCC BAIS Wellness Portal
+
+                </h3>
+
+                <p>
+
+                    Guidance and Counseling Office
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <p class="footer-description">
+
+            Providing a secure, confidential,
+            and student-centered wellness platform
+            designed to promote emotional,
+            psychological, and academic well-being.
+
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#hero">
+
+                Home
+
+            </a>
+
+            <a href="#features">
+
+                Features
+
+            </a>
+
+            <a href="#loginSection">
+
+                Login
+
+            </a>
+
+            <a href="index.html">
+
+                Homepage
+
+            </a>
+
+        </div>
+
+        <div class="footer-copy">
+
+            © 2026 LCC BAIS Student Wellness Portal.
+            All Rights Reserved.
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!--==========================================
+FLOATING GLOW
+===========================================-->
+
+<div class="floating-glow glow-left"></div>
+
+<div class="floating-glow glow-right"></div>
+
+<!--==========================================
+SCRIPTS
+===========================================-->
+
+<script type="module" src="firebase.js"></script>
+
+<script type="module" src="student-login.js"></script>
+
+</body>
+
+</html>

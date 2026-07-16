@@ -1,0 +1,1638 @@
+/*==================================================
+LCC BAIS STUDENT WELLNESS PORTAL
+MOOD TRACKER
+PART 1A
+==================================================*/
+
+/*==============================
+GOOGLE FONT
+==============================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/*==============================
+ROOT
+==============================*/
+
+:root{
+
+    --primary:#57f5a4;
+    --primary-dark:#27bf73;
+    --background:#071611;
+    --surface:#10251c;
+
+    --glass:rgba(255,255,255,.08);
+    --border:rgba(255,255,255,.12);
+
+    --text:#ffffff;
+    --text-soft:#d4efe3;
+
+    --radius:24px;
+
+    --shadow:
+    0 15px 40px rgba(0,0,0,.35);
+
+}
+
+/*==============================
+RESET
+==============================*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    background:
+    radial-gradient(circle at top left,#1a6240 0%,transparent 35%),
+    radial-gradient(circle at bottom right,#11402a 0%,transparent 40%),
+    var(--background);
+
+    color:var(--text);
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    cursor:none;
+
+}
+
+/*==============================
+SCROLLBAR
+==============================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:30px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#0a1d16;
+
+}
+
+/*==============================
+LOADER
+==============================*/
+
+.loader{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#06150f;
+
+    z-index:9999;
+
+    transition:.6s ease;
+
+}
+
+.loader-card{
+
+    width:420px;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    background:var(--glass);
+
+    border:1px solid var(--border);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:var(--shadow);
+
+}
+
+.loader-logo{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    animation:floatLogo 3s ease-in-out infinite;
+
+}
+
+.loader-card h1{
+
+    margin-top:18px;
+
+    font-size:34px;
+
+}
+
+.loader-card h3{
+
+    margin-top:10px;
+
+    color:var(--text-soft);
+
+    font-weight:500;
+
+}
+
+.loader-card p{
+
+    margin:25px 0;
+
+    color:var(--text-soft);
+
+}
+
+.progress-bar{
+
+    width:100%;
+
+    height:8px;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    width:0;
+
+    height:100%;
+
+    background:linear-gradient(90deg,var(--primary),var(--primary-dark));
+
+    animation:loading 2s forwards;
+
+}
+
+.loader small{
+
+    display:block;
+
+    margin-top:15px;
+
+    color:var(--text-soft);
+
+}
+
+/*==============================
+BACKGROUND
+==============================*/
+
+.background-glow{
+
+    position:fixed;
+
+    width:500px;
+
+    height:500px;
+
+    top:-200px;
+
+    left:-180px;
+
+    background:#2eff98;
+
+    filter:blur(140px);
+
+    opacity:.15;
+
+    pointer-events:none;
+
+}
+
+.floating-leaves,
+.particles{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+}
+
+/*==============================
+MAIN
+==============================*/
+
+.main-content{
+
+    margin-left:300px;
+
+    padding:35px;
+
+    min-height:100vh;
+
+}
+
+/*==============================
+HEADER
+==============================*/
+
+.page-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:30px;
+
+    margin-bottom:35px;
+
+}
+
+.page-badge{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    background:rgba(87,245,164,.15);
+
+    color:#dffff1;
+
+    margin-bottom:15px;
+
+}
+
+.page-header h1{
+
+    font-size:46px;
+
+    margin-bottom:10px;
+
+}
+
+.page-header p{
+
+    color:var(--text-soft);
+
+    max-width:650px;
+
+    line-height:1.8;
+
+}
+
+.header-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:18px 22px;
+
+    border-radius:22px;
+
+    background:var(--glass);
+
+    border:1px solid var(--border);
+
+    backdrop-filter:blur(20px);
+
+}
+
+.header-card i{
+
+    font-size:34px;
+
+    color:var(--primary);
+
+}
+
+/*==============================
+ANIMATION
+==============================*/
+
+@keyframes loading{
+
+    from{
+
+        width:0;
+
+    }
+
+    to{
+
+        width:100%;
+
+    }
+
+}
+
+@keyframes floatLogo{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+}
+/*==================================================
+LCC BAIS STUDENT WELLNESS PORTAL
+MOOD TRACKER
+PART 2
+==================================================*/
+
+/*==============================
+SIDEBAR
+==============================*/
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:280px;
+    height:100vh;
+    padding:30px 22px;
+    background:rgba(8,22,17,.92);
+    backdrop-filter:blur(25px);
+    border-right:1px solid rgba(255,255,255,.08);
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    z-index:500;
+}
+
+.school-logo{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    display:block;
+    margin:0 auto 15px;
+    object-fit:cover;
+    border:3px solid rgba(87,245,164,.5);
+    box-shadow:0 0 25px rgba(87,245,164,.4);
+}
+
+.sidebar h2{
+    text-align:center;
+    font-size:28px;
+    margin-bottom:8px;
+}
+
+.sidebar p{
+    text-align:center;
+    color:var(--text-soft);
+    font-size:14px;
+    margin-bottom:35px;
+}
+
+.sidebar-nav{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.sidebar-nav a{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:16px 18px;
+    color:#dff7ec;
+    text-decoration:none;
+    border-radius:18px;
+    transition:.35s;
+    cursor:pointer;
+}
+
+.sidebar-nav a i{
+    width:22px;
+    text-align:center;
+    font-size:18px;
+}
+
+.sidebar-nav a:hover{
+    background:rgba(87,245,164,.15);
+    transform:translateX(6px);
+    color:#fff;
+}
+
+.sidebar-nav a.active{
+    background:linear-gradient(135deg,#57f5a4,#1cbf75);
+    color:#04120c;
+    font-weight:700;
+    box-shadow:0 0 25px rgba(87,245,164,.45);
+}
+
+.sidebar-nav a.active i{
+    color:#04120c;
+}
+
+/*==============================
+GLASS CARD
+==============================*/
+
+.glass-card{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.12);
+    backdrop-filter:blur(18px);
+    border-radius:28px;
+    padding:30px;
+    margin-bottom:35px;
+    box-shadow:0 15px 35px rgba(0,0,0,.30);
+    transition:.35s;
+}
+
+.glass-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 20px 45px rgba(87,245,164,.15);
+}
+
+/*==============================
+SECTION TITLE
+==============================*/
+
+.section-title{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:15px;
+}
+
+.section-title i{
+    width:55px;
+    height:55px;
+    border-radius:18px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+    background:rgba(87,245,164,.15);
+    color:var(--primary);
+}
+
+.section-title h2{
+    font-size:28px;
+}
+
+.section-description{
+    color:var(--text-soft);
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+/*==============================
+MOOD GRID
+==============================*/
+
+.mood-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:22px;
+    margin-top:25px;
+}
+
+.mood-option{
+    background:rgba(255,255,255,.05);
+    border:2px solid rgba(255,255,255,.08);
+    border-radius:24px;
+    color:#fff;
+    padding:30px 20px;
+    cursor:pointer;
+    transition:.35s;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:15px;
+    font-size:46px;
+}
+
+.mood-option span{
+    font-size:16px;
+    font-weight:600;
+}
+
+.mood-option:hover{
+    transform:translateY(-8px) scale(1.05);
+    border-color:#57f5a4;
+    box-shadow:0 0 30px rgba(87,245,164,.35);
+}
+
+.mood-option.active{
+    background:linear-gradient(135deg,#57f5a4,#1cbf75);
+    color:#04120c;
+    border:none;
+    box-shadow:0 0 35px rgba(87,245,164,.55);
+}
+
+/*==============================
+FORM
+==============================*/
+
+.form-group{
+    margin-top:25px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:10px;
+    font-weight:600;
+    font-size:16px;
+}
+
+textarea{
+    width:100%;
+    min-height:150px;
+    resize:vertical;
+    padding:18px;
+    border-radius:18px;
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.10);
+    color:#fff;
+    outline:none;
+    font-family:Poppins,sans-serif;
+    transition:.3s;
+}
+
+textarea:focus{
+    border-color:#57f5a4;
+    box-shadow:0 0 20px rgba(87,245,164,.25);
+}
+
+.slider-wrapper{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.slider-wrapper span{
+    width:55px;
+    text-align:center;
+    color:var(--text-soft);
+}
+
+input[type="range"]{
+    flex:1;
+    accent-color:#57f5a4;
+}
+
+select{
+    width:100%;
+    padding:15px;
+    border-radius:16px;
+    background:rgba(255,255,255,.08);
+    color:#fff;
+    border:1px solid rgba(255,255,255,.10);
+    outline:none;
+    font-family:Poppins,sans-serif;
+}
+
+select option{
+    background:#0d2219;
+}
+
+/*==============================
+BUTTONS
+==============================*/
+
+.primary-btn,
+.secondary-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding:16px 32px;
+    border:none;
+    border-radius:18px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.primary-btn{
+    margin-top:30px;
+    background:linear-gradient(135deg,#57f5a4,#1cbf75);
+    color:#05150d;
+    box-shadow:0 0 30px rgba(87,245,164,.35);
+}
+
+.primary-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 0 45px rgba(87,245,164,.60);
+}
+
+.secondary-btn{
+    background:rgba(255,255,255,.08);
+    color:#fff;
+    border:1px solid rgba(255,255,255,.12);
+}
+
+.secondary-btn:hover{
+    background:rgba(87,245,164,.18);
+    transform:translateY(-4px);
+}
+/*==================================================
+LCC BAIS STUDENT WELLNESS PORTAL
+MOOD TRACKER
+PART 3A
+SUCCESS POPUP + MOOD HISTORY
+==================================================*/
+
+/*==============================
+SUCCESS POPUP
+==============================*/
+
+.success-popup{
+    position:fixed;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:rgba(0,0,0,.55);
+    backdrop-filter:blur(8px);
+    opacity:0;
+    visibility:hidden;
+    transition:.35s ease;
+    z-index:3000;
+}
+
+.success-popup.show{
+    opacity:1;
+    visibility:visible;
+}
+
+.success-card{
+    width:420px;
+    max-width:90%;
+    padding:40px 35px;
+    text-align:center;
+    border-radius:28px;
+    background:rgba(16,37,28,.95);
+    border:1px solid rgba(87,245,164,.25);
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.45),
+        0 0 40px rgba(87,245,164,.18);
+    transform:translateY(30px) scale(.9);
+    transition:.35s;
+}
+
+.success-popup.show .success-card{
+    transform:translateY(0) scale(1);
+}
+
+.success-card i{
+    font-size:72px;
+    color:var(--primary);
+    margin-bottom:20px;
+    text-shadow:0 0 30px rgba(87,245,164,.55);
+}
+
+.success-card h2{
+    font-size:32px;
+    margin-bottom:12px;
+}
+
+.success-card p{
+    color:var(--text-soft);
+    line-height:1.8;
+}
+
+/*==============================
+HISTORY SECTION
+==============================*/
+
+.history-card{
+    margin-top:35px;
+}
+
+.history-filter{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    margin:25px 0 30px;
+}
+
+.filter-btn{
+    padding:12px 24px;
+    border-radius:30px;
+    border:none;
+    cursor:pointer;
+    background:rgba(255,255,255,.06);
+    color:#fff;
+    font-weight:600;
+    transition:.3s;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.filter-btn:hover{
+    background:rgba(87,245,164,.15);
+    border-color:rgba(87,245,164,.35);
+    transform:translateY(-2px);
+}
+
+.filter-btn.active{
+    background:linear-gradient(135deg,#57f5a4,#1cbf75);
+    color:#04120c;
+    box-shadow:0 0 20px rgba(87,245,164,.35);
+}
+
+/*==============================
+HISTORY CONTAINER
+==============================*/
+
+#historyContainer{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/*==============================
+MOOD ENTRY CARD
+==============================*/
+
+.mood-entry{
+    position:relative;
+    padding:24px;
+    border-radius:22px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    transition:.35s;
+    overflow:hidden;
+}
+
+.mood-entry:hover{
+    transform:translateY(-5px);
+    border-color:rgba(87,245,164,.25);
+    box-shadow:0 15px 35px rgba(87,245,164,.10);
+}
+
+.mood-entry::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:0;
+    width:5px;
+    height:100%;
+    background:linear-gradient(
+        to bottom,
+        #57f5a4,
+        #1cbf75
+    );
+}
+
+.mood-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    margin-bottom:15px;
+}
+
+.mood-left{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.mood-emoji{
+    width:70px;
+    height:70px;
+    border-radius:20px;
+    background:rgba(87,245,164,.12);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:38px;
+    box-shadow:0 0 20px rgba(87,245,164,.18);
+}
+
+.mood-info h3{
+    font-size:22px;
+    margin-bottom:5px;
+}
+
+.mood-date{
+    color:var(--text-soft);
+    font-size:14px;
+}
+
+.delete-entry{
+    width:44px;
+    height:44px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    background:rgba(255,70,70,.12);
+    color:#ff6b6b;
+    transition:.3s;
+}
+
+.delete-entry:hover{
+    background:#ff5252;
+    color:#fff;
+    transform:rotate(10deg) scale(1.1);
+}
+
+.mood-details{
+    margin-top:18px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.detail-box{
+    padding:15px;
+    border-radius:18px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.06);
+}
+
+.detail-box strong{
+    display:block;
+    margin-bottom:8px;
+    color:var(--primary);
+    font-size:14px;
+}
+
+.detail-box span{
+    color:var(--text-soft);
+    line-height:1.6;
+    word-break:break-word;
+}
+
+.note-box{
+    margin-top:18px;
+    padding:18px;
+    border-radius:18px;
+    background:rgba(255,255,255,.04);
+    border-left:4px solid var(--primary);
+}
+
+.note-box h4{
+    margin-bottom:10px;
+    color:var(--primary);
+}
+
+.note-box p{
+    color:var(--text-soft);
+    line-height:1.8;
+}
+/*==================================================
+LCC BAIS STUDENT WELLNESS PORTAL
+MOOD TRACKER
+PART 3B
+EMPTY STATE • BOTTOM ACTIONS • PAGE TRANSITION
+==================================================*/
+
+/*==============================
+EMPTY HISTORY
+==============================*/
+
+.empty-history{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:70px 30px;
+    border-radius:28px;
+    background:rgba(255,255,255,.05);
+    border:2px dashed rgba(87,245,164,.18);
+    transition:.35s;
+}
+
+.empty-history:hover{
+    border-color:rgba(87,245,164,.35);
+    transform:translateY(-4px);
+}
+
+.empty-history i{
+    width:100px;
+    height:100px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    margin-bottom:25px;
+    font-size:54px;
+    color:var(--primary);
+    background:rgba(87,245,164,.12);
+    box-shadow:
+        0 0 25px rgba(87,245,164,.18),
+        inset 0 0 20px rgba(87,245,164,.10);
+}
+
+.empty-history h3{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.empty-history p{
+    max-width:480px;
+    color:var(--text-soft);
+    line-height:1.8;
+}
+
+/*==============================
+BOTTOM ACTIONS
+==============================*/
+
+.bottom-actions{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:45px 0 20px;
+}
+
+.bottom-actions .secondary-btn{
+    min-width:250px;
+    height:58px;
+    font-size:16px;
+    font-weight:600;
+    border-radius:18px;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.12);
+    color:#fff;
+    box-shadow:0 12px 30px rgba(0,0,0,.20);
+}
+
+.bottom-actions .secondary-btn:hover{
+    background:linear-gradient(135deg,#57f5a4,#1cbf75);
+    color:#05150d;
+    transform:translateY(-4px);
+    box-shadow:0 0 30px rgba(87,245,164,.35);
+}
+
+.bottom-actions i{
+    font-size:17px;
+}
+
+/*==============================
+PAGE TRANSITION
+==============================*/
+
+.page-transition{
+    position:fixed;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:rgba(5,16,12,.95);
+    backdrop-filter:blur(18px);
+    opacity:0;
+    visibility:hidden;
+    transition:.4s ease;
+    z-index:9999;
+}
+
+.page-transition.show{
+    opacity:1;
+    visibility:visible;
+}
+
+.transition-card{
+    width:430px;
+    max-width:90%;
+    padding:45px 35px;
+    text-align:center;
+    border-radius:30px;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.12);
+    backdrop-filter:blur(20px);
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.45),
+        0 0 40px rgba(87,245,164,.15);
+    animation:popup .45s ease;
+}
+
+.transition-logo{
+    width:95px;
+    height:95px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:20px;
+    border:3px solid rgba(87,245,164,.40);
+    box-shadow:0 0 25px rgba(87,245,164,.30);
+    animation:floatLogo 3s ease-in-out infinite;
+}
+
+.transition-card h2{
+    font-size:34px;
+    margin-bottom:8px;
+}
+
+.transition-card h3{
+    font-size:19px;
+    font-weight:500;
+    color:var(--text-soft);
+    margin-bottom:20px;
+}
+
+.transition-card p{
+    color:var(--text-soft);
+    margin-bottom:25px;
+    line-height:1.7;
+}
+
+.page-transition .progress-bar{
+    width:100%;
+    height:8px;
+    overflow:hidden;
+    border-radius:30px;
+    background:rgba(255,255,255,.08);
+}
+
+.page-transition .progress-fill{
+    width:0%;
+    height:100%;
+    background:linear-gradient(
+        90deg,
+        #57f5a4,
+        #1cbf75
+    );
+    animation:loading 1.6s forwards;
+}
+
+/*==============================
+SCROLL REVEAL
+==============================*/
+
+.fade-up{
+    opacity:0;
+    transform:translateY(40px);
+    transition:.7s ease;
+}
+
+.fade-up.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/*==============================
+SOFT GLOW UTILITIES
+==============================*/
+
+.glow-border{
+    border:1px solid rgba(87,245,164,.22);
+    box-shadow:
+        0 0 18px rgba(87,245,164,.12);
+}
+
+.glow-text{
+    color:#ffffff;
+    text-shadow:
+        0 0 12px rgba(87,245,164,.25),
+        0 0 24px rgba(87,245,164,.18);
+}
+
+/*==============================
+POPUP ANIMATION
+==============================*/
+
+@keyframes popup{
+
+    from{
+
+        opacity:0;
+        transform:translateY(25px) scale(.92);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0) scale(1);
+
+    }
+
+}
+
+/*==============================
+CARD HOVER EFFECT
+==============================*/
+
+.glass-card,
+.mood-entry,
+.success-card,
+.transition-card{
+
+    animation:fadeCard .6s ease;
+
+}
+
+@keyframes fadeCard{
+
+    from{
+
+        opacity:0;
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+/*==================================================
+LCC BAIS STUDENT WELLNESS PORTAL
+MOOD TRACKER
+PART 3C
+RESPONSIVE • FLOATING EFFECTS • FINAL POLISH
+==================================================*/
+
+/*==============================
+FLOATING PARTICLES
+==============================*/
+
+.particles::before,
+.particles::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background-image:
+        radial-gradient(circle,rgba(87,245,164,.45) 2px,transparent 2px),
+        radial-gradient(circle,rgba(255,255,255,.28) 1px,transparent 1px);
+    background-size:140px 140px,90px 90px;
+    animation:particleMove 30s linear infinite;
+    opacity:.35;
+}
+
+.particles::after{
+    animation-duration:45s;
+    opacity:.18;
+    transform:scale(1.2);
+}
+
+@keyframes particleMove{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-200px);
+    }
+
+}
+
+/*==============================
+FLOATING LEAVES
+==============================*/
+
+.floating-leaves::before,
+.floating-leaves::after{
+    content:"🍃";
+    position:absolute;
+    font-size:26px;
+    opacity:.25;
+    animation:leafFloat 16s linear infinite;
+}
+
+.floating-leaves::before{
+    left:10%;
+    top:105%;
+}
+
+.floating-leaves::after{
+    left:82%;
+    top:110%;
+    animation-delay:8s;
+}
+
+@keyframes leafFloat{
+
+    0%{
+        transform:translateY(0) rotate(0deg);
+    }
+
+    50%{
+        transform:translate(-40px,-60vh) rotate(180deg);
+    }
+
+    100%{
+        transform:translate(40px,-120vh) rotate(360deg);
+    }
+
+}
+
+/*==============================
+BACKGROUND GLOW
+==============================*/
+
+.background-glow::after{
+    content:"";
+    position:absolute;
+    width:420px;
+    height:420px;
+    right:-180px;
+    bottom:-180px;
+    background:#57f5a4;
+    opacity:.12;
+    filter:blur(140px);
+    border-radius:50%;
+}
+
+/*==============================
+GLASS EFFECT
+==============================*/
+
+.glass-card,
+.sidebar,
+.header-card,
+.success-card,
+.transition-card{
+
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+
+}
+
+/*==============================
+SMOOTH TRANSITIONS
+==============================*/
+
+button,
+a,
+textarea,
+select,
+input,
+.glass-card,
+.mood-option,
+.filter-btn{
+
+    transition:.35s ease;
+
+}
+
+/*==============================
+FOCUS STATE
+==============================*/
+
+button:focus,
+textarea:focus,
+select:focus,
+input:focus{
+
+    outline:none;
+    box-shadow:
+        0 0 0 3px rgba(87,245,164,.18),
+        0 0 25px rgba(87,245,164,.25);
+
+}
+
+/*==============================
+TEXT SELECTION
+==============================*/
+
+::selection{
+
+    background:#57f5a4;
+    color:#071611;
+
+}
+
+/*==============================
+TABLET
+==============================*/
+
+@media (max-width:1100px){
+
+    .sidebar{
+
+        width:240px;
+
+    }
+
+    .main-content{
+
+        margin-left:240px;
+        padding:25px;
+
+    }
+
+    .page-header{
+
+        flex-direction:column;
+        align-items:flex-start;
+
+    }
+
+    .header-card{
+
+        width:100%;
+
+    }
+
+    .mood-grid{
+
+        grid-template-columns:repeat(3,1fr);
+
+    }
+
+}
+
+/*==============================
+MOBILE
+==============================*/
+
+@media (max-width:768px){
+
+    .sidebar{
+
+        position:relative;
+        width:100%;
+        height:auto;
+        border-right:none;
+        padding:20px;
+
+    }
+
+    .sidebar-nav{
+
+        margin-top:20px;
+
+    }
+
+    .main-content{
+
+        margin-left:0;
+        padding:20px;
+
+    }
+
+    .page-header h1{
+
+        font-size:34px;
+
+    }
+
+    .section-title h2{
+
+        font-size:24px;
+
+    }
+
+    .mood-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .mood-option{
+
+        font-size:36px;
+        padding:22px 15px;
+
+    }
+
+    .mood-option span{
+
+        font-size:14px;
+
+    }
+
+    .mood-top{
+
+        flex-direction:column;
+        align-items:flex-start;
+
+    }
+
+    .mood-details{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .bottom-actions{
+
+        flex-direction:column;
+
+    }
+
+    .bottom-actions button{
+
+        width:100%;
+
+    }
+
+}
+
+/*==============================
+SMALL PHONES
+==============================*/
+
+@media (max-width:480px){
+
+    .loader-card,
+    .transition-card,
+    .success-card{
+
+        width:95%;
+        padding:28px;
+
+    }
+
+    .page-header h1{
+
+        font-size:28px;
+
+    }
+
+    .page-header p{
+
+        font-size:14px;
+
+    }
+
+    .glass-card{
+
+        padding:20px;
+
+    }
+
+    .section-title{
+
+        flex-direction:column;
+        align-items:flex-start;
+
+    }
+
+    .section-title i{
+
+        width:48px;
+        height:48px;
+        font-size:20px;
+
+    }
+
+    .mood-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .primary-btn,
+    .secondary-btn{
+
+        width:100%;
+
+    }
+
+}
+
+/*==============================
+FINAL GLOW ANIMATION
+==============================*/
+
+@keyframes pulseGlow{
+
+    0%,100%{
+
+        box-shadow:0 0 18px rgba(87,245,164,.20);
+
+    }
+
+    50%{
+
+        box-shadow:
+            0 0 30px rgba(87,245,164,.45),
+            0 0 60px rgba(87,245,164,.20);
+
+    }
+
+}
+
+.primary-btn,
+.mood-option.active,
+.header-card{
+
+    animation:pulseGlow 3s infinite ease-in-out;
+
+}
+
+/*==============================
+END OF CSS
+==============================*/
+/*==================================================
+CUSTOM CURSOR
+==================================================*/
+
+.cursor-dot{
+
+    position:fixed;
+
+    width:8px;
+
+    height:8px;
+
+    background:#57f5a4;
+
+    border-radius:50%;
+
+    pointer-events:none;
+
+    z-index:999999;
+
+    transform:translate(-50%,-50%);
+
+    box-shadow:
+
+    0 0 12px #57f5a4,
+
+    0 0 24px #57f5a4;
+
+}
+
+.cursor-ring{
+
+    position:fixed;
+
+    width:38px;
+
+    height:38px;
+
+    border:2px solid rgba(87,245,164,.7);
+
+    border-radius:50%;
+
+    pointer-events:none;
+
+    z-index:999998;
+
+    transform:translate(-50%,-50%);
+
+    transition:
+
+    width .2s,
+
+    height .2s,
+
+    border-color .2s,
+
+    background .2s;
+
+    box-shadow:
+
+    0 0 20px rgba(87,245,164,.35);
+
+}
+button,
+a,
+input,
+textarea,
+select{
+
+    cursor:none !important;
+
+}

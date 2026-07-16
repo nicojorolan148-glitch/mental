@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Checking Reset Link...</title>
+</head>
+
+<body>
+
+<h2>Verifying your password reset link...</h2>
+
+
+<script type="module">
+
+import { auth } from "./firebase.js";
+
+import {
+    verifyPasswordResetCode
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
+
+
+const params = new URLSearchParams(
+    window.location.search
+);
+
+
+const oobCode = params.get("oobCode");
+
+
+if(!oobCode){
+
+    document.body.innerHTML =
+    "<h2>Invalid Reset Link</h2>";
+
+}
+else{
+
+
+try{
+
+
+await verifyPasswordResetCode(
+    auth,
+    oobCode
+);
+
+
+// send to your design page
+
+window.location.href =
+"verification-success.html?oobCode=" + oobCode;
+
+
+}
+catch(error){
+
+
+document.body.innerHTML =
+"<h2>Expired or Invalid Reset Link</h2>";
+
+
+}
+
+
+}
+
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,837 @@
+/*======================================================
+        LCC BAIS WELLNESS PORTAL
+        VERIFY EMAIL
+        PART 1
+======================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+:root{
+
+    --primary:#74ff9c;
+    --secondary:#00ffae;
+    --dark:#07110b;
+    --card:rgba(255,255,255,.06);
+    --border:rgba(255,255,255,.08);
+    --text:#ffffff;
+    --muted:#b8c9bc;
+
+}
+
+body{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+    135deg,
+    #06110a,
+    #0b1d12,
+    #08160d);
+
+    color:var(--text);
+
+    overflow-x:hidden;
+
+    position:relative;
+
+    cursor:none;
+
+}
+
+/*======================================================
+                PAGE LOADER
+======================================================*/
+
+#pageLoader{
+
+    position:fixed;
+    inset:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    rgba(5,15,10,.96);
+
+    z-index:9999;
+
+    transition:.8s;
+
+}
+
+.loader-content{
+
+    width:340px;
+
+    text-align:center;
+
+}
+
+.loader-logo{
+
+    width:90px;
+    height:90px;
+
+    margin:auto;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+
+    color:var(--primary);
+
+    font-size:38px;
+
+    background:
+    rgba(255,255,255,.05);
+
+    box-shadow:
+
+    0 0 30px
+    rgba(116,255,156,.35);
+
+}
+
+.loader-content h2{
+
+    margin-top:25px;
+
+    font-size:28px;
+
+    font-weight:700;
+
+}
+
+.loader-bar{
+
+    width:100%;
+    height:8px;
+
+    margin-top:30px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.loader-progress{
+
+    display:block;
+
+    width:0%;
+
+    height:100%;
+
+    background:
+    linear-gradient(
+    90deg,
+    #74ff9c,
+    #00ffae);
+
+}
+
+/*======================================================
+            VERIFY WRAPPER
+======================================================*/
+
+.verify-wrapper{
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:80px 20px;
+
+}
+
+.verify-card{
+
+    width:100%;
+    max-width:700px;
+
+    text-align:center;
+
+    background:var(--card);
+
+    border:1px solid var(--border);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:28px;
+
+    padding:55px;
+
+    box-shadow:
+
+    0 0 45px
+    rgba(116,255,156,.12);
+
+}
+
+.verify-icon{
+
+    width:120px;
+    height:120px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    font-size:55px;
+
+    color:var(--primary);
+
+    background:
+    rgba(116,255,156,.08);
+
+    box-shadow:
+
+    0 0 40px
+    rgba(116,255,156,.30);
+
+}
+
+.verify-card h1{
+
+    margin-top:30px;
+
+    font-size:46px;
+
+    font-weight:800;
+
+}
+
+.verify-card p{
+
+    margin-top:18px;
+
+    color:var(--muted);
+
+    font-size:17px;
+
+    line-height:1.8;
+
+}
+/*======================================================
+            STATUS BOX
+======================================================*/
+
+.status-box{
+
+    margin-top:35px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+
+    padding:18px 20px;
+
+    border-radius:18px;
+
+    background:rgba(116,255,156,.10);
+
+    border:1px solid rgba(116,255,156,.25);
+
+    color:#74ff9c;
+
+    font-weight:600;
+
+}
+
+.status-box i{
+
+    font-size:22px;
+
+}
+
+/*======================================================
+            INSTRUCTION BOX
+======================================================*/
+
+.instruction-box{
+
+    margin-top:35px;
+
+    text-align:left;
+
+    padding:30px;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.instruction-box h3{
+
+    color:#74ff9c;
+
+    font-size:24px;
+
+    margin-bottom:20px;
+
+}
+
+.instruction-box ol{
+
+    padding-left:22px;
+
+    color:#d6e3da;
+
+    line-height:2;
+
+}
+
+.instruction-box li{
+
+    margin-bottom:10px;
+
+}
+
+/*======================================================
+            BUTTON GROUP
+======================================================*/
+
+.button-group{
+
+    margin-top:35px;
+
+    display:flex;
+
+    gap:18px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+.gmail-btn,
+.resend-btn{
+
+    min-width:240px;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.gmail-btn{
+
+    background:linear-gradient(
+    135deg,
+    #74ff9c,
+    #00ffae);
+
+    color:#07110b;
+
+    box-shadow:
+
+    0 0 25px
+    rgba(116,255,156,.35);
+
+}
+
+.gmail-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+
+    0 0 35px
+    rgba(116,255,156,.55);
+
+}
+
+.resend-btn{
+
+    background:rgba(255,255,255,.05);
+
+    color:#ffffff;
+
+    border:1px solid rgba(255,255,255,.10);
+
+}
+
+.resend-btn:hover{
+
+    background:rgba(116,255,156,.10);
+
+    border-color:#74ff9c;
+
+    box-shadow:
+
+    0 0 30px
+    rgba(116,255,156,.25);
+
+}
+
+/*======================================================
+            MESSAGE
+======================================================*/
+
+.verify-message{
+
+    min-height:24px;
+
+    margin-top:28px;
+
+    color:#74ff9c;
+
+    font-weight:600;
+
+    text-align:center;
+
+}
+/*======================================================
+                BACK TO LOGIN
+======================================================*/
+
+.back-login{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    margin-top:35px;
+
+    color:#74ff9c;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.back-login:hover{
+
+    color:#ffffff;
+
+    transform:translateX(-6px);
+
+}
+
+/*======================================================
+                SECURITY NOTE
+======================================================*/
+
+.security-note{
+
+    margin-top:40px;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    color:#cfe4d6;
+
+    line-height:1.7;
+
+}
+
+.security-note i{
+
+    font-size:24px;
+
+    color:#74ff9c;
+
+}
+
+/*======================================================
+                FOOTER
+======================================================*/
+
+footer{
+
+    text-align:center;
+
+    color:#b8c9bc;
+
+    padding:30px 20px;
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+/*======================================================
+            FLOATING LEAVES
+======================================================*/
+
+.leaf{
+
+    position:fixed;
+
+    width:18px;
+
+    height:18px;
+
+    background:rgba(116,255,156,.35);
+
+    border-radius:50% 0;
+
+    filter:blur(.5px);
+
+    opacity:.55;
+
+    pointer-events:none;
+
+    animation:leafFloat linear infinite;
+
+    z-index:-2;
+
+}
+
+.leaf1{left:6%;animation-duration:14s;}
+.leaf2{left:24%;animation-duration:18s;animation-delay:3s;}
+.leaf3{left:50%;animation-duration:15s;animation-delay:5s;}
+.leaf4{left:75%;animation-duration:17s;animation-delay:2s;}
+.leaf5{left:92%;animation-duration:20s;animation-delay:7s;}
+
+@keyframes leafFloat{
+
+    from{
+
+        transform:translateY(110vh) rotate(0deg);
+
+    }
+
+    to{
+
+        transform:translateY(-20vh) rotate(360deg);
+
+    }
+
+}
+
+/*======================================================
+            BACKGROUND GLOW
+======================================================*/
+
+.background-effects{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:-4;
+
+}
+
+.glow{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(90px);
+
+}
+
+.glow1{
+
+    width:500px;
+
+    height:500px;
+
+    left:-120px;
+
+    top:-120px;
+
+    background:rgba(0,255,120,.18);
+
+    animation:glowMove1 10s ease-in-out infinite;
+
+}
+
+.glow2{
+
+    width:600px;
+
+    height:600px;
+
+    right:-150px;
+
+    bottom:-150px;
+
+    background:rgba(0,255,180,.14);
+
+    animation:glowMove2 14s ease-in-out infinite;
+
+}
+
+@keyframes glowMove1{
+
+    0%{transform:translate(0,0);}
+
+    50%{transform:translate(70px,40px);}
+
+    100%{transform:translate(0,0);}
+
+}
+
+@keyframes glowMove2{
+
+    0%{transform:translate(0,0);}
+
+    50%{transform:translate(-80px,-60px);}
+
+    100%{transform:translate(0,0);}
+
+}
+
+.floating-glow{
+
+    position:fixed;
+
+    width:320px;
+
+    height:320px;
+
+    border-radius:50%;
+
+    filter:blur(90px);
+
+    pointer-events:none;
+
+    z-index:-3;
+
+}
+
+.glow-left{
+
+    left:-120px;
+
+    bottom:-100px;
+
+    background:rgba(116,255,156,.14);
+
+}
+
+.glow-right{
+
+    right:-120px;
+
+    top:-100px;
+
+    background:rgba(0,255,170,.12);
+
+}
+
+/*======================================================
+                CUSTOM CURSOR
+======================================================*/
+
+.cursor{
+
+    position:fixed;
+
+    width:14px;
+
+    height:14px;
+
+    border-radius:50%;
+
+    background:#74ff9c;
+
+    box-shadow:
+    0 0 12px rgba(116,255,156,.8),
+    0 0 30px rgba(116,255,156,.6);
+
+    pointer-events:none;
+
+    transform:translate(-50%,-50%);
+
+    transition:.25s;
+
+    z-index:999999;
+
+}
+
+.cursor-trail{
+
+    position:fixed;
+
+    width:40px;
+
+    height:40px;
+
+    border:2px solid rgba(116,255,156,.45);
+
+    border-radius:50%;
+
+    pointer-events:none;
+
+    transform:translate(-50%,-50%);
+
+    transition:.25s;
+
+    z-index:999998;
+
+}
+
+.cursor.active{
+
+    width:20px;
+
+    height:20px;
+
+    background:#ffffff;
+
+}
+
+.cursor-trail.active{
+
+    width:60px;
+
+    height:60px;
+
+    border-color:#74ff9c;
+
+}
+
+a,
+button,
+input{
+
+    cursor:none;
+
+}
+
+/*======================================================
+                MOBILE
+======================================================*/
+
+@media(max-width:768px){
+
+    .verify-card{
+
+        padding:35px 25px;
+
+    }
+
+    .verify-card h1{
+
+        font-size:34px;
+
+    }
+
+    .button-group{
+
+        flex-direction:column;
+
+    }
+
+    .gmail-btn,
+    .resend-btn{
+
+        width:100%;
+
+    }
+
+}
+/*====================================
+    CUSTOM CURSOR FIX
+====================================*/
+
+html,
+body,
+*{
+    cursor: none !important;
+}
+
+a,
+button,
+input,
+textarea,
+select,
+label,
+.gmail-btn,
+.resend-btn,
+.back-login{
+    cursor: none !important;
+}
+
+.cursor,
+.cursor-trail{
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    pointer-events: none;
+
+    z-index: 999999;
+
+}

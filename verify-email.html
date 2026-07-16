@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Email Verification | LCC Wellness Portal</title>
+
+    <link
+        rel="stylesheet"
+        href="verify-email.css">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!--==============================
+            CUSTOM CURSOR
+    ==============================-->
+
+    <div class="cursor"></div>
+    <div class="cursor-trail"></div>
+
+    <!--==============================
+            PAGE LOADER
+    ==============================-->
+
+    <div id="pageLoader">
+
+        <div class="loader-content">
+
+            <div class="loader-logo">
+
+                <i class="fas fa-envelope-open-text"></i>
+
+            </div>
+
+            <h2>
+
+                Preparing Verification...
+
+            </h2>
+
+            <div class="loader-bar">
+
+                <span class="loader-progress"></span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!--==============================
+            BACKGROUND EFFECTS
+    ==============================-->
+
+    <div id="particles"></div>
+
+    <div class="background-effects">
+
+        <div class="glow glow1"></div>
+
+        <div class="glow glow2"></div>
+
+    </div>
+
+    <div class="floating-glow glow-left"></div>
+
+    <div class="floating-glow glow-right"></div>
+
+    <div class="leaf leaf1"></div>
+    <div class="leaf leaf2"></div>
+    <div class="leaf leaf3"></div>
+    <div class="leaf leaf4"></div>
+    <div class="leaf leaf5"></div>
+
+    <!--==============================
+            MAIN WRAPPER
+    ==============================-->
+
+    <div class="verify-wrapper">
+
+        <div class="verify-card">
+
+            <div class="verify-icon">
+
+                <i class="fas fa-envelope-circle-check"></i>
+
+            </div>
+
+            <h1>
+
+                Verify Your Email
+
+            </h1>
+
+            <p>
+
+                Your account has been created successfully.
+
+                We've sent a verification email to your Gmail address.
+
+            </p>
+                        <!--==================================
+                    EMAIL STATUS
+            ===================================-->
+
+            <div class="status-box">
+
+                <i class="fas fa-circle-check"></i>
+
+                <span>
+
+                    Verification email has been sent successfully.
+
+                </span>
+
+            </div>
+
+            <div class="instruction-box">
+
+                <h3>
+
+                    Next Steps
+
+                </h3>
+
+                <ol>
+    <li>📥 Open your Gmail account.</li>
+
+    <li>
+        📧 Check your <b>Inbox</b>.<br>
+        📂 If you don't find it, check your <b>Spam</b> folder.
+    </li>
+
+    <li>✅ Open the verification email from Firebase Authentication.</li>
+
+    <li>🔗 Click the <b>Verify Email</b> button.</li>
+
+    <li>🔐 Return to the Student Login page.</li>
+
+    <li>📝 Log in to continue to the Student Information Form.</li>
+</ol>
+            </div>
+
+            <!--==================================
+                    ACTION BUTTONS
+            ===================================-->
+
+            <div class="button-group">
+
+                <a
+                    href="https://mail.google.com"
+                    target="_blank"
+                    class="gmail-btn">
+
+                    <i class="fas fa-envelope"></i>
+
+                    Open Gmail
+
+                </a>
+
+                <button
+                    id="resendEmail"
+                    class="resend-btn">
+
+                    <i class="fas fa-paper-plane"></i>
+
+                    Resend Verification Email
+
+                </button>
+
+            </div>
+
+            <div
+                id="verifyMessage"
+                class="verify-message">
+
+            </div>
+
+            <a
+                href="student-login.html"
+                class="back-login">
+
+                <i class="fas fa-arrow-left"></i>
+
+                Back to Student Login
+
+            </a>
+                        <!--==================================
+                    SECURITY NOTICE
+            ===================================-->
+
+            <div class="security-note">
+
+                <i class="fas fa-shield-heart"></i>
+
+                <span>
+
+                    For your security, only verified email
+                    addresses are allowed to access the
+                    LCC Wellness Portal.
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!--==================================
+                FOOTER
+    ===================================-->
+
+    <footer>
+
+        © 2026 LCC Bais Wellness Portal
+
+        <br>
+
+        Secure Student Authentication System
+
+    </footer>
+
+    <!--==================================
+                JAVASCRIPT
+    ===================================-->
+
+    <script
+        type="module"
+        src="verify-email.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Information | LCC Bais Wellness Portal</title>
+
+<link rel="stylesheet" href="student-information.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Custom Cursor -->
+
+<div class="cursor"></div>
+<div class="cursor-trail"></div>
+
+<!-- Background Glow -->
+
+<div class="background-glow"></div>
+
+<div class="container">
+
+<div class="form-card">
+
+<div class="title">
+
+<i class="fa-solid fa-user-graduate"></i>
+
+<h1>Student Information</h1>
+
+<p>
+Please complete your profile before accessing the
+Wellness Portal.
+</p>
+
+</div>
+
+<form id="studentForm">
+
+<!-- PERSONAL INFORMATION -->
+
+<div class="section-title">
+
+<i class="fa-solid fa-user"></i>
+
+<span>Personal Information</span>
+
+</div>
+
+<div class="input-group">
+
+<label>Email Address</label>
+
+<input
+type="email"
+id="email"
+readonly>
+
+</div>
+
+<div class="input-group">
+
+<label>Student ID</label>
+
+<input
+type="text"
+id="studentID"
+placeholder="Enter Student ID"
+required>
+
+</div>
+
+<div class="row">
+
+<div class="input-group">
+
+<label>First Name</label>
+
+<input
+type="text"
+id="firstName"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>Middle Name (Optional)</label>
+
+<input
+type="text"
+id="middleName">
+
+</div>
+
+</div>
+
+<div class="input-group">
+
+<label>Last Name</label>
+
+<input
+type="text"
+id="lastName"
+required>
+
+</div>
+
+<div class="row">
+
+<div class="input-group">
+
+<label>Gender</label>
+
+<select id="gender" required>
+
+<option value="">Select Gender</option>
+
+<option>Male</option>
+
+<option>Female</option>
+
+<option>Prefer not to say</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>Birth Date</label>
+
+<input
+type="date"
+id="birthDate"
+required>
+
+</div>
+
+</div>
+
+<div class="input-group">
+
+<label>Contact Number</label>
+
+<input
+type="tel"
+id="contactNumber"
+placeholder="09XXXXXXXXX"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>Complete Address</label>
+
+<textarea
+id="address"
+rows="3"
+required></textarea>
+
+</div>
+
+
+
+<!-- ===========================
+     EMERGENCY CONTACT
+=========================== -->
+
+<div class="section-title">
+
+    <i class="fa-solid fa-phone-volume"></i>
+
+    <span>Emergency Contact</span>
+
+</div>
+
+<div class="input-group">
+
+    <label>Emergency Contact Name</label>
+
+    <input
+        type="text"
+        id="emergencyContact"
+        placeholder="Enter Full Name"
+        required>
+
+</div>
+
+<div class="row">
+
+    <div class="input-group">
+
+        <label>Relationship</label>
+
+        <select id="relationship" required>
+
+            <option value="">Select Relationship</option>
+
+            <option>Father</option>
+
+            <option>Mother</option>
+
+            <option>Guardian</option>
+
+            <option>Brother</option>
+
+            <option>Sister</option>
+
+            <option>Relative</option>
+
+            <option>Friend</option>
+
+            <option>Others</option>
+
+        </select>
+
+    </div>
+
+    <div class="input-group">
+
+        <label>Emergency Contact Number</label>
+
+        <input
+            type="tel"
+            id="emergencyNumber"
+            placeholder="09XXXXXXXXX"
+            required>
+
+    </div>
+
+</div>
+
+<!-- ===========================
+     CONFIRMATION
+=========================== -->
+
+<div class="confirm-box">
+
+    <label>
+
+        <input
+            type="checkbox"
+            id="confirmInfo"
+            required>
+
+        I confirm that the information above is true and correct.
+
+    </label>
+
+</div>
+
+<!-- ===========================
+     SAVE BUTTON
+=========================== -->
+
+<button
+    type="submit"
+    id="saveBtn"
+    class="save-btn">
+
+    <i class="fa-solid fa-floppy-disk"></i>
+
+    Save & Continue
+
+</button>
+
+<div
+    id="message"
+    class="message">
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+<!-- ===========================
+     LOADER
+=========================== -->
+
+<div
+id="loader"
+class="loader">
+
+    <div class="loader-box">
+
+        <div class="spinner"></div>
+
+        <h2>Saving Student Information...</h2>
+
+        <p>
+            Please wait while we securely save your profile.
+        </p>
+
+    </div>
+
+</div>
+
+<script type="module" src="student-information.js"></script>
+
+</body>
+
+</html>

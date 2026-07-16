@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+
+Student Registration | LCC Wellness Portal
+
+</title>
+
+<link rel="stylesheet"
+href="student-register.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor"></div>
+    <div class="cursor-trail"></div>
+<!--==================================
+            LOADING SCREEN
+===================================-->
+
+<div id="pageLoader">
+
+    <div class="loader-content">
+
+        <div class="loader-logo">
+
+            <i class="fas fa-user-plus"></i>
+
+        </div>
+
+        <h2>
+
+            Creating Student Portal...
+
+        </h2>
+
+        <div class="loader-bar">
+
+            <span class="loader-progress"></span>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!--==================================
+        BACKGROUND EFFECTS
+===================================-->
+
+<div class="background-effects">
+
+    <div class="glow glow1"></div>
+
+    <div class="glow glow2"></div>
+
+</div>
+
+<div id="particles"></div>
+
+<!--==================================
+        MAIN CONTAINER
+===================================-->
+
+<main class="register-wrapper">
+
+<!--==================================
+        LEFT PANEL
+===================================-->
+
+<section class="register-panel">
+
+<div class="register-content">
+
+<a href="student-login.html"
+class="back-home">
+
+<i class="fas fa-arrow-left"></i>
+
+Back to Login
+
+</a>
+
+<h1>
+
+Create
+
+<span>
+
+Student Account
+
+</span>
+
+</h1>
+
+<p class="subtitle">
+
+Register your LCC Wellness Portal account.
+
+Your Gmail will be used to sign in securely through Firebase Authentication.
+
+</p>
+
+<form id="registerForm">
+
+<!-- EMAIL -->
+
+<div class="input-box">
+
+<i class="fas fa-envelope"></i>
+
+<input
+type="email"
+id="email"
+placeholder="Enter Gmail Address"
+required>
+
+</div>
+
+<!-- PASSWORD -->
+
+<div class="input-box">
+
+<i class="fas fa-lock"></i>
+
+<input
+type="password"
+id="password"
+placeholder="Create Password"
+required>
+
+<button
+type="button"
+id="togglePassword"
+class="toggle-password">
+
+<i class="fas fa-eye"></i>
+
+</button>
+
+</div>
+
+<!-- CONFIRM PASSWORD -->
+
+<div class="input-box">
+
+<i class="fas fa-lock"></i>
+
+<input
+type="password"
+id="confirmPassword"
+placeholder="Confirm Password"
+required>
+
+<button
+type="button"
+id="toggleConfirmPassword"
+class="toggle-password">
+
+<i class="fas fa-eye"></i>
+
+</button>
+
+</div>
+
+<div class="terms">
+
+<label>
+
+<input
+type="checkbox"
+id="agreeTerms"
+required>
+
+<span>
+
+I agree to the Terms &
+Privacy Policy
+
+</span>
+
+</label>
+
+</div>
+
+<button
+type="submit"
+class="register-btn">
+
+<i class="fas fa-user-plus"></i>
+
+Create Account
+
+</button>
+
+<div
+id="registerMessage"
+class="register-message">
+
+</div>
+        <!-- Already have the Register button and message above -->
+
+        <div class="divider">
+
+            <span>Already have an account?</span>
+
+        </div>
+
+        <button
+            type="button"
+            id="loginAccount"
+            class="login-btn">
+
+            <i class="fas fa-right-to-bracket"></i>
+
+            Back to Login
+
+        </button>
+
+    </form>
+
+</div>
+
+</section>
+
+<!--==================================
+            RIGHT PANEL
+===================================-->
+
+<section class="welcome-panel">
+
+    <div class="welcome-overlay"></div>
+
+    <div class="welcome-content">
+
+        <img
+            src="aboutlogo/lcc logo.jpg"
+            alt="LCC Logo"
+            class="welcome-logo">
+
+        <h1>
+
+            Welcome to
+
+            <span>
+
+                LCC Wellness Portal
+
+            </span>
+
+        </h1>
+
+        <p>
+
+            Create your secure student account to access
+            wellness resources, counseling appointments,
+            announcements, and your personal student dashboard.
+
+        </p>
+
+        <div class="feature-list">
+
+            <div class="feature">
+
+                <i class="fas fa-user-shield"></i>
+
+                <span>
+
+                    Secure Firebase Authentication
+
+                </span>
+
+            </div>
+
+            <div class="feature">
+
+                <i class="fas fa-heart"></i>
+
+                <span>
+
+                    Student Wellness Services
+
+                </span>
+
+            </div>
+
+            <div class="feature">
+
+                <i class="fas fa-calendar-check"></i>
+
+                <span>
+
+                    Online Appointment Booking
+
+                </span>
+
+            </div>
+
+            <div class="feature">
+
+                <i class="fas fa-book-open"></i>
+
+                <span>
+
+                    Wellness Learning Resources
+
+                </span>
+
+            </div>
+
+            <div class="feature">
+
+                <i class="fas fa-school"></i>
+
+                <span>
+
+                    Elementary • JHS • SHS • College
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!--==================================
+        FLOATING LEAVES
+===================================-->
+
+<div class="leaf leaf1"></div>
+<div class="leaf leaf2"></div>
+<div class="leaf leaf3"></div>
+<div class="leaf leaf4"></div>
+<div class="leaf leaf5"></div>
+
+<!--==================================
+        FLOATING GLOW
+===================================-->
+
+<div class="floating-glow glow-left"></div>
+<div class="floating-glow glow-right"></div>
+
+<!--==================================
+            FOOTER
+===================================-->
+
+<footer>
+
+    © 2026 LCC Bais Wellness Portal
+
+</footer>
+
+<!--==================================
+        FIREBASE
+===================================-->
+
+<script type="module" src="firebase.js"></script>
+
+<!--==================================
+        REGISTER SCRIPT
+===================================-->
+
+<script type="module" src="student-register.js"></script>
+
+</body>
+
+</html>

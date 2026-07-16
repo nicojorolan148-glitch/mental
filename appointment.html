@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Counseling Appointment | LCC BAIS Student Wellness Portal
+</title>
+
+<link rel="stylesheet"
+href="appointment.css">
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--==================================================
+PREMIUM DASHBOARD CURSOR
+===================================================-->
+
+<div class="cursor"></div>
+
+<div class="cursor-trail"></div>
+
+<div class="mouse-glow"></div>
+
+<!--==================================================
+PREMIUM LOADING SCREEN
+===================================================-->
+
+<div id="loader" class="loader">
+
+    <div class="loader-card">
+
+        <img
+        src="aboutlogo/lcc logo.jpg"
+        class="loader-logo"
+        alt="LCC Logo">
+
+        <h1>LCC BAIS</h1>
+
+        <h3>Student Wellness Portal</h3>
+
+        <p>
+
+            Preparing Counseling Appointment...
+
+        </p>
+
+        <div class="progress-bar">
+
+            <div class="progress-fill"></div>
+
+        </div>
+
+        <small>
+
+            Please wait...
+
+        </small>
+
+    </div>
+
+</div>
+
+<!--==================================================
+BACKGROUND EFFECTS
+===================================================-->
+
+<div class="background-glow"></div>
+
+<div class="floating-leaves"></div>
+
+<div class="particles"></div>
+
+<!--==================================================
+SIDEBAR
+===================================================-->
+
+<aside class="sidebar">
+
+<div>
+
+<img
+src="aboutlogo/lcc logo.jpg"
+class="school-logo"
+alt="LCC Logo">
+
+<h2>
+
+LCC BAIS
+
+</h2>
+
+<p>
+
+Student Wellness Portal
+
+</p>
+
+<nav class="sidebar-nav">
+
+<a href="dashboard.html">
+
+<i class="fas fa-house"></i>
+
+Dashboard
+
+</a>
+
+<a href="mood-tracker.html">
+
+<i class="far fa-face-smile"></i>
+
+Mood Tracker
+
+</a>
+
+<a
+class="active"
+href="appointment.html">
+
+<i class="far fa-calendar-check"></i>
+
+Appointment
+
+</a>
+
+<a href="journal.html">
+
+<i class="far fa-book-open"></i>
+
+Journal
+
+</a>
+
+<a href="profile.html">
+
+<i class="far fa-user"></i>
+
+My Profile
+
+</a>
+
+<a href="settings.html">
+
+<i class="fas fa-gear"></i>
+
+Settings
+
+</a>
+
+<a id="logoutBtn">
+
+<i class="fas fa-right-from-bracket"></i>
+
+Logout
+
+</a>
+
+</nav>
+
+</div>
+
+</aside>
+
+<!--==================================================
+MAIN CONTENT
+===================================================-->
+
+<main class="main-content">
+
+<!--==================================================
+HEADER
+===================================================-->
+
+<header class="page-header">
+
+<div>
+
+<span class="page-badge">
+
+📅 Counseling Appointment
+
+</span>
+
+<h1>
+
+Book a Confidential Counseling Session
+
+</h1>
+
+<p>
+
+We're here to support your academic,
+emotional, and personal well-being.
+
+Your appointment details remain
+private and confidential.
+
+</p>
+
+</div>
+
+<div class="header-card">
+
+<div class="header-icon">
+
+<i class="fas fa-calendar-check"></i>
+
+</div>
+
+<div>
+
+<h3>
+
+Guidance Office
+
+</h3>
+
+<small>
+
+Safe • Private • Professional
+
+</small>
+
+</div>
+
+</div>
+
+</header>
+
+<!--==================================================
+LIVE INFORMATION
+===================================================-->
+
+<section class="top-widgets">
+
+<div class="glass-card live-clock-card">
+
+<i class="fas fa-clock"></i>
+
+<div>
+
+<h4>
+
+Current Time
+
+</h4>
+
+<h2 id="liveClock">
+
+00:00:00
+
+</h2>
+
+</div>
+
+</div>
+
+<div class="glass-card today-card">
+
+<i class="fas fa-calendar-day"></i>
+
+<div>
+
+<h4>
+
+Today's Date
+
+</h4>
+
+<h2 id="todayDate">
+
+Loading...
+
+</h2>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==================================================
+STUDENT INFORMATION
+===================================================-->
+
+<section class="glass-card">
+
+<div class="section-title">
+
+<i class="fas fa-user-graduate"></i>
+
+<h2>
+
+Student Information
+
+</h2>
+
+</div>
+
+<p class="section-description">
+
+Your information is automatically
+retrieved from the Student Information
+System.
+
+No manual input is required.
+
+</p>
+
+<div class="student-grid">
+
+<div class="info-box">
+
+<label>
+
+Student Name
+
+</label>
+
+<h3 id="studentName">
+
+Loading...
+
+</h3>
+
+</div>
+
+<div class="info-box">
+
+<label>
+
+Student ID
+
+</label>
+
+<h3 id="studentID">
+
+Loading...
+
+</h3>
+
+</div>
+
+<div class="info-box">
+
+<label>
+
+Email Address
+
+</label>
+
+<h3 id="studentEmail">
+
+Loading...
+
+</h3>
+
+</div>
+
+<div class="info-box">
+
+<label>
+
+Course
+
+</label>
+
+<h3 id="studentCourse">
+
+Loading...
+
+</h3>
+
+</div>
+
+<div class="info-box">
+
+<label>
+
+Year Level
+
+</label>
+
+<h3 id="studentYear">
+
+Loading...
+
+</h3>
+
+</div>
+
+<div class="info-box">
+
+<label>
+
+Section
+
+</label>
+
+<h3 id="studentSection">
+
+Loading...
+
+</h3>
+
+</div>
+
+</div>
+
+</section>
+<!--==================================================
+APPOINTMENT DETAILS
+===================================================-->
+
+<section class="glass-card appointment-card">
+
+<div class="section-title">
+
+<i class="fas fa-calendar-plus"></i>
+
+<h2>
+
+Appointment Details
+
+</h2>
+
+</div>
+
+<p class="section-description">
+
+Choose your preferred counseling schedule.
+Available time slots are subject to confirmation
+by the Guidance Office.
+
+</p>
+
+<!--==========================
+DATE
+===========================-->
+
+<div class="form-group">
+
+<label>
+
+<i class="fas fa-calendar-day"></i>
+
+Preferred Appointment Date
+
+</label>
+
+<input
+type="date"
+id="appointmentDate"
+class="premium-input">
+
+</div>
+
+<!--==========================
+TIME
+===========================-->
+
+<div class="form-group">
+
+<label>
+
+<i class="fas fa-clock"></i>
+
+Available Time
+
+</label>
+
+<div class="time-grid">
+
+<button
+class="time-card"
+data-time="8:00 AM">
+
+🕗
+
+<span>
+
+8:00 AM
+
+</span>
+
+</button>
+
+<button
+class="time-card"
+data-time="9:00 AM">
+
+🕘
+
+<span>
+
+9:00 AM
+
+</span>
+
+</button>
+
+<button
+class="time-card"
+data-time="10:00 AM">
+
+🕙
+
+<span>
+
+10:00 AM
+
+</span>
+
+</button>
+
+<button
+class="time-card"
+data-time="1:00 PM">
+
+🕐
+
+<span>
+
+1:00 PM
+
+</span>
+
+</button>
+
+<button
+class="time-card"
+data-time="2:00 PM">
+
+🕑
+
+<span>
+
+2:00 PM
+
+</span>
+
+</button>
+
+<button
+class="time-card"
+data-time="3:00 PM">
+
+🕒
+
+<span>
+
+3:00 PM
+
+</span>
+
+</button>
+
+</div>
+
+</div>
+
+<!--==========================
+APPOINTMENT TYPE
+===========================-->
+
+<div class="form-group">
+
+<label>
+
+<i class="fas fa-list-check"></i>
+
+Appointment Type
+
+</label>
+
+<div class="appointment-grid">
+
+<button
+class="appointment-type"
+data-type="Academic Concern">
+
+🎓
+
+<span>
+
+Academic Concern
+
+</span>
+
+</button>
+
+<button
+class="appointment-type"
+data-type="Mental Health">
+
+🧠
+
+<span>
+
+Mental Health
+
+</span>
+
+</button>
+
+<button
+class="appointment-type"
+data-type="Career Guidance">
+
+💼
+
+<span>
+
+Career Guidance
+
+</span>
+
+</button>
+
+<button
+class="appointment-type"
+data-type="Personal Concern">
+
+👥
+
+<span>
+
+Personal Concern
+
+</span>
+
+</button>
+
+<button
+class="appointment-type"
+data-type="Family Concern">
+
+🏠
+
+<span>
+
+Family Concern
+
+</span>
+
+</button>
+
+<button
+class="appointment-type"
+data-type="Financial Concern">
+
+💰
+
+<span>
+
+Financial Concern
+
+</span>
+
+</button>
+
+<button
+class="appointment-type"
+data-type="Other">
+
+✨
+
+<span>
+
+Other
+
+</span>
+
+</button>
+
+</div>
+
+</div>
+
+<!--==========================
+REASON
+===========================-->
+
+<div class="form-group">
+
+<label>
+
+<i class="fas fa-pen"></i>
+
+Reason for Appointment
+
+</label>
+
+<textarea
+id="appointmentReason"
+placeholder="Please describe your concern.
+
+Your response is confidential and will only be viewed by authorized Guidance Office staff.">
+
+</textarea>
+
+</div>
+
+<!--==========================
+PRIORITY
+===========================-->
+
+<div class="form-group">
+
+<label>
+
+<i class="fas fa-triangle-exclamation"></i>
+
+Priority
+
+</label>
+
+<div class="priority-grid">
+
+<button
+class="priority-card"
+data-priority="Normal">
+
+🟢
+
+<span>
+
+Normal
+
+</span>
+
+</button>
+
+<button
+class="priority-card"
+data-priority="Important">
+
+🟡
+
+<span>
+
+Important
+
+</span>
+
+</button>
+
+<button
+class="priority-card"
+data-priority="Urgent">
+
+🔴
+
+<span>
+
+Urgent
+
+</span>
+
+</button>
+
+</div>
+
+</div>
+
+<!--==========================
+CONFIDENTIALITY NOTICE
+===========================-->
+
+<div class="confidential-box">
+
+<i class="fas fa-lock"></i>
+
+<div>
+
+<h3>
+
+Confidentiality Notice
+
+</h3>
+
+<p>
+
+Your appointment details are confidential
+and will only be viewed by authorized
+Guidance Office staff.
+
+</p>
+
+</div>
+
+</div>
+
+<!--==========================
+SUBMIT BUTTON
+===========================-->
+
+<button
+id="submitAppointment"
+class="primary-btn">
+
+<i class="fas fa-paper-plane"></i>
+
+Submit Appointment Request
+
+</button>
+
+</section>
+<!--==================================================
+SUCCESS POPUP
+===================================================-->
+
+<div
+id="successPopup"
+class="success-popup">
+
+<div class="success-card">
+
+<i class="fas fa-circle-check"></i>
+
+<h2>
+
+Appointment Submitted!
+
+</h2>
+
+<p>
+
+Your appointment request has been
+successfully submitted to the
+Guidance Office.
+
+</p>
+
+<div class="status-pill pending">
+
+🟡 Pending
+
+</div>
+
+<button
+id="closePopup"
+class="primary-btn">
+
+Done
+
+</button>
+
+</div>
+
+</div>
+
+<!--==================================================
+APPOINTMENT HISTORY
+===================================================-->
+
+<section class="glass-card history-card">
+
+<div class="section-title">
+
+<i class="fas fa-clock-rotate-left"></i>
+
+<h2>
+
+Appointment History
+
+</h2>
+
+</div>
+
+<p class="section-description">
+
+View all of your previous counseling
+appointment requests.
+
+</p>
+
+<div class="history-filters">
+
+<button
+class="filter-btn active"
+data-filter="All">
+
+All
+
+</button>
+
+<button
+class="filter-btn"
+data-filter="Pending">
+
+Pending
+
+</button>
+
+<button
+class="filter-btn"
+data-filter="Approved">
+
+Approved
+
+</button>
+
+<button
+class="filter-btn"
+data-filter="Completed">
+
+Completed
+
+</button>
+
+<button
+class="filter-btn"
+data-filter="Cancelled">
+
+Cancelled
+
+</button>
+
+</div>
+
+<div id="appointmentHistory">
+
+<div class="empty-history">
+
+<i class="fas fa-calendar-xmark"></i>
+
+<h3>
+
+No Appointment History
+
+</h3>
+
+<p>
+
+Your submitted appointments
+will appear here.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==================================================
+SUMMARY
+===================================================-->
+
+<section class="summary-grid">
+
+<div class="summary-card">
+
+<i class="fas fa-calendar-check"></i>
+
+<h3 id="totalAppointments">
+
+0
+
+</h3>
+
+<p>
+
+Total Appointments
+
+</p>
+
+</div>
+
+<div class="summary-card">
+
+<i class="fas fa-hourglass-half"></i>
+
+<h3 id="pendingAppointments">
+
+0
+
+</h3>
+
+<p>
+
+Pending
+
+</p>
+
+</div>
+
+<div class="summary-card">
+
+<i class="fas fa-circle-check"></i>
+
+<h3 id="approvedAppointments">
+
+0
+
+</h3>
+
+<p>
+
+Approved
+
+</p>
+
+</div>
+
+<div class="summary-card">
+
+<i class="fas fa-award"></i>
+
+<h3 id="completedAppointments">
+
+0
+
+</h3>
+
+<p>
+
+Completed
+
+</p>
+
+</div>
+
+</section>
+
+<!--==================================================
+GUIDANCE OFFICE
+===================================================-->
+
+<section class="glass-card">
+
+<div class="section-title">
+
+<i class="fas fa-building"></i>
+
+<h2>
+
+Guidance Office
+
+</h2>
+
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+
+<i class="fas fa-location-dot"></i>
+
+<h3>
+
+Office
+
+</h3>
+
+<p>
+
+LCC BAIS Campus
+Guidance Office
+
+</p>
+
+</div>
+
+<div class="contact-card">
+
+<i class="fas fa-envelope"></i>
+
+<h3>
+
+Email
+
+</h3>
+
+<p>
+
+guidance@lccbais.edu.ph
+
+</p>
+
+</div>
+
+<div class="contact-card">
+
+<i class="fas fa-phone"></i>
+
+<h3>
+
+Contact
+
+</h3>
+
+<p>
+
+(035) 123-4567
+
+</p>
+
+</div>
+
+<div class="contact-card">
+
+<i class="fas fa-clock"></i>
+
+<h3>
+
+Office Hours
+
+</h3>
+
+<p>
+
+Monday - Friday
+
+8:00 AM - 5:00 PM
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==================================================
+EMERGENCY NOTICE
+===================================================-->
+
+<section class="glass-card emergency-card">
+
+<div class="section-title">
+
+<i class="fas fa-triangle-exclamation"></i>
+
+<h2>
+
+Need Immediate Help?
+
+</h2>
+
+</div>
+
+<p>
+
+If you are experiencing an emergency
+or are in immediate emotional distress,
+please contact the Guidance Office,
+a trusted family member,
+or your local emergency services immediately.
+
+</p>
+
+</section>
+
+<!--==================================================
+FAQ
+===================================================-->
+
+<section class="glass-card">
+
+<div class="section-title">
+
+<i class="fas fa-circle-question"></i>
+
+<h2>
+
+Frequently Asked Questions
+
+</h2>
+
+</div>
+
+<div class="faq-item">
+
+<h3>
+
+How long does approval take?
+
+</h3>
+
+<p>
+
+Usually within 1–3 working days.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>
+
+Can I cancel my appointment?
+
+</h3>
+
+<p>
+
+Yes. Once cancellation is available,
+you may request it from your dashboard
+or contact the Guidance Office.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>
+
+Will my appointment remain confidential?
+
+</h3>
+
+<p>
+
+Yes.
+
+Your information is only accessible
+to authorized Guidance Office staff.
+
+</p>
+
+</div>
+
+</section>
+
+<!--==================================================
+BACK BUTTON
+===================================================-->
+
+<div class="bottom-actions">
+
+<button
+id="backDashboard"
+class="secondary-btn">
+
+<i class="fas fa-arrow-left"></i>
+
+Back to Dashboard
+
+</button>
+
+</div>
+
+<!--==================================================
+PAGE TRANSITION
+===================================================-->
+
+<div
+id="pageTransition"
+class="page-transition">
+
+<div class="transition-card">
+
+<img
+src="aboutlogo/lcc logo.jpg"
+class="transition-logo"
+alt="LCC Logo">
+
+<h2>
+
+LCC BAIS
+
+</h2>
+
+<h3>
+
+Student Wellness Portal
+
+</h3>
+
+<p id="transitionText">
+
+Returning to Dashboard...
+
+</p>
+
+<div class="progress-bar">
+
+<div class="progress-fill"></div>
+
+</div>
+
+</div>
+
+</div>
+
+</main>
+
+<!--==================================================
+JAVASCRIPT
+===================================================-->
+<!--==================================================
+PREMIUM CURSOR
+===================================================-->
+
+<div class="cursor-dot"></div>
+
+<div class="cursor-ring"></div>
+<script
+type="module"
+src="appointment.js"></script>
+<!-- PREMIUM CANCEL MODAL -->
+
+<div class="cancel-modal" id="cancelModal">
+
+    <div class="cancel-card">
+
+        <div class="cancel-icon">
+
+            <i class="fas fa-triangle-exclamation"></i>
+
+        </div>
+
+        <h2>Cancel Appointment?</h2>
+
+        <p>
+
+            Are you sure you want to cancel
+            your counseling appointment?
+
+        </p>
+
+        <div class="queue-box">
+
+            Queue Number
+
+            <span id="cancelQueueNumber">
+
+                Queue 001
+
+            </span>
+
+        </div>
+
+        <small>
+
+            This action cannot be undone.
+
+        </small>
+
+        <div class="cancel-buttons">
+
+            <button
+            class="keep-btn"
+            id="keepAppointment">
+
+                Keep Appointment
+
+            </button>
+
+            <button
+            class="confirm-cancel-btn"
+            id="confirmCancel">
+
+                Cancel Appointment
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

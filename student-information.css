@@ -1,0 +1,685 @@
+/*=========================================
+    STUDENT INFORMATION
+    LCC BAIS WELLNESS PORTAL
+=========================================*/
+
+/*==============================
+RESET
+==============================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html,
+body{
+    width:100%;
+    min-height:100vh;
+    overflow-x:hidden;
+    cursor:none;
+    scroll-behavior:smooth;
+}
+
+/*==============================
+BODY
+==============================*/
+
+body{
+
+    background:
+    radial-gradient(circle at top left,#2eff9d18,transparent 40%),
+    radial-gradient(circle at bottom right,#00ff9920,transparent 45%),
+    linear-gradient(135deg,#031b12,#02110b);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:60px 20px;
+
+    position:relative;
+
+}
+
+/*==============================
+BACKGROUND GLOW
+==============================*/
+
+.background-glow{
+
+    position:fixed;
+
+    width:900px;
+    height:900px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(circle,
+    rgba(46,255,157,.25),
+    transparent 70%);
+
+    filter:blur(90px);
+
+    animation:glowPulse 6s ease-in-out infinite;
+
+    z-index:0;
+
+}
+
+/*==============================
+CONTAINER
+==============================*/
+
+.container{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/*==============================
+FORM CARD
+==============================*/
+
+.form-card{
+
+    width:100%;
+    max-width:900px;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:30px;
+
+    padding:45px;
+
+    box-shadow:
+
+    0 0 35px rgba(46,255,157,.18);
+
+}
+
+/*==============================
+TITLE
+==============================*/
+
+.title{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+.title i{
+
+    font-size:75px;
+
+    color:#72ffb0;
+
+    margin-bottom:15px;
+
+    text-shadow:
+
+    0 0 20px #72ffb0,
+    0 0 45px #72ffb0;
+
+}
+
+.title h1{
+
+    color:white;
+
+    font-size:42px;
+
+    font-weight:800;
+
+    margin-bottom:12px;
+
+}
+
+.title p{
+
+    color:#d8ffea;
+
+    font-size:17px;
+
+    line-height:1.7;
+
+}
+
+/*==============================
+SECTION TITLE
+==============================*/
+
+.section-title{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    color:#7dffb8;
+
+    font-size:22px;
+    font-weight:700;
+
+    margin-top:35px;
+    margin-bottom:22px;
+
+}
+
+.section-title i{
+
+    font-size:25px;
+
+}
+
+/*==============================
+INPUT GROUP
+==============================*/
+
+.input-group{
+
+    margin-bottom:22px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    color:white;
+
+    font-size:15px;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+}
+
+/*==============================
+INPUTS
+==============================*/
+
+input,
+textarea,
+select{
+
+    width:100%;
+
+    padding:16px 18px;
+
+    border-radius:14px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    background:rgba(255,255,255,.06);
+
+    color:white;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+input::placeholder,
+textarea::placeholder{
+
+    color:#b8d9c7;
+
+}
+
+textarea{
+
+    resize:none;
+
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+
+    border-color:#55ff9b;
+
+    box-shadow:
+
+    0 0 18px rgba(85,255,155,.30);
+
+}
+
+/*==============================
+READ ONLY
+==============================*/
+
+input[readonly]{
+
+    background:rgba(255,255,255,.03);
+
+    color:#89ffc1;
+
+    cursor:none;
+
+}
+
+/*==============================
+ROW
+==============================*/
+
+.row{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+/*=========================================
+CONFIRMATION BOX
+=========================================*/
+
+.confirm-box{
+
+    margin-top:30px;
+    margin-bottom:30px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:15px;
+
+    padding:18px;
+
+}
+
+.confirm-box label{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    color:#e8fff2;
+
+    font-size:15px;
+
+    cursor:none;
+
+}
+
+.confirm-box input{
+
+    width:20px;
+    height:20px;
+
+    accent-color:#52ff98;
+
+}
+
+/*=========================================
+SAVE BUTTON
+=========================================*/
+
+.save-btn{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:16px;
+
+    background:linear-gradient(135deg,#32ff93,#12c46b);
+
+    color:#022414;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    cursor:none;
+
+    transition:.35s;
+
+    box-shadow:
+    0 0 25px rgba(50,255,147,.30);
+
+}
+
+.save-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 0 40px rgba(50,255,147,.55);
+
+}
+
+.save-btn i{
+
+    margin-right:10px;
+
+}
+
+/*=========================================
+MESSAGE
+=========================================*/
+
+.message{
+
+    text-align:center;
+
+    margin-top:20px;
+
+    color:#7dffb8;
+
+    font-weight:600;
+
+    font-size:15px;
+
+}
+
+/*=========================================
+LOADER
+=========================================*/
+
+.loader{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    background:rgba(0,0,0,.75);
+
+    backdrop-filter:blur(10px);
+
+    z-index:99999;
+
+}
+
+.loader-box{
+
+    width:360px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:25px;
+
+    backdrop-filter:blur(18px);
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+.loader-box h2{
+
+    color:#7dffb8;
+
+    margin-top:20px;
+
+    margin-bottom:12px;
+
+}
+
+.loader-box p{
+
+    color:white;
+
+    line-height:1.7;
+
+}
+
+.spinner{
+
+    width:70px;
+    height:70px;
+
+    margin:auto;
+
+    border:6px solid rgba(255,255,255,.15);
+
+    border-top:6px solid #48ff97;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+
+}
+
+/*=========================================
+CUSTOM CURSOR
+=========================================*/
+
+.cursor{
+
+    width:12px;
+    height:12px;
+
+    background:#61ffae;
+
+    border-radius:50%;
+
+    position:fixed;
+
+    pointer-events:none;
+
+    z-index:999999;
+
+    transform:translate(-50%,-50%);
+
+    box-shadow:0 0 18px #61ffae;
+
+}
+
+.cursor-trail{
+
+    width:34px;
+    height:34px;
+
+    border:2px solid rgba(97,255,174,.6);
+
+    border-radius:50%;
+
+    position:fixed;
+
+    pointer-events:none;
+
+    z-index:999998;
+
+    transform:translate(-50%,-50%);
+
+    transition:.12s;
+
+}
+
+/*=========================================
+ANIMATIONS
+=========================================*/
+
+@keyframes glowPulse{
+
+0%{
+
+transform:scale(.95);
+opacity:.5;
+
+}
+
+50%{
+
+transform:scale(1.08);
+opacity:1;
+
+}
+
+100%{
+
+transform:scale(.95);
+opacity:.5;
+
+}
+
+}
+
+@keyframes spin{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+
+
+/*=========================================
+SCROLLBAR
+=========================================*/
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#42ff95;
+
+border-radius:30px;
+
+}
+/*=========================================
+SELECT DESIGN
+=========================================*/
+
+select{
+
+    background:#20372b;
+    color:#ffffff;
+
+    appearance:none;
+    -webkit-appearance:none;
+    -moz-appearance:none;
+
+    cursor:none;
+
+}
+
+select option{
+
+    background:#20372b;
+    color:#ffffff;
+
+}
+
+select option:hover{
+
+    background:#32ff93;
+    color:#022414;
+
+}
+
+select option:checked{
+
+    background:#32ff93;
+    color:#022414;
+
+}
+
+/*=========================================
+RESPONSIVE
+=========================================*/
+
+@media(max-width:768px){
+
+.form-card{
+
+padding:30px 20px;
+
+}
+
+.title h1{
+
+font-size:32px;
+
+}
+
+.title p{
+
+font-size:15px;
+
+}
+
+.row{
+
+grid-template-columns:1fr;
+
+}
+
+.section-title{
+
+font-size:18px;
+
+}
+
+input,
+select,
+textarea{
+
+font-size:14px;
+
+padding:14px;
+
+}
+
+.save-btn{
+
+font-size:16px;
+
+}
+
+.loader-box{
+
+width:92%;
+
+}
+
+}
+button,
+input,
+select,
+textarea,
+label,
+a{
+    cursor:none !important;
+}

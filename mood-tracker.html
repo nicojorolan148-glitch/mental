@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Mood Tracker | LCC BAIS Student Wellness Portal</title>
+
+<link rel="stylesheet"
+href="mood-tracker.css">
+<link rel="stylesheet" href="cursor.css">
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+
+<div class="cursor-dot"></div>
+
+<div class="cursor-ring"></div>
+
+<!--=========================================
+PREMIUM LOADING SCREEN
+==========================================-->
+
+<div id="loader" class="loader">
+
+    <div class="loader-card">
+
+        <img
+        src="aboutlogo/lcc logo.jpg"
+        class="loader-logo"
+        alt="LCC Logo">
+
+        <h1>LCC BAIS</h1>
+
+        <h3>Student Wellness Portal</h3>
+
+        <p>
+
+            Preparing Mood Tracker...
+
+        </p>
+
+        <div class="progress-bar">
+
+            <div class="progress-fill"></div>
+
+        </div>
+
+        <small>
+
+            Please wait...
+
+        </small>
+
+    </div>
+
+</div>
+
+<!-- Floating Background -->
+
+<div class="background-glow"></div>
+
+<div class="floating-leaves"></div>
+
+<div class="particles"></div>
+
+<!--=========================================
+SIDEBAR
+==========================================-->
+
+<aside class="sidebar">
+
+    <div>
+
+        <img
+        src="aboutlogo/lcc logo.jpg"
+        class="school-logo"
+        alt="LCC Logo">
+
+        <h2>
+
+            LCC BAIS
+
+        </h2>
+
+        <p>
+
+            Student Wellness Portal
+
+        </p>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html">
+
+                <i class="fas fa-house"></i>
+
+                Dashboard
+
+            </a>
+
+            <a
+            class="active"
+            href="mood-tracker.html">
+
+                <i class="far fa-face-smile"></i>
+
+                Mood Tracker
+
+            </a>
+
+            <a href="appointment.html">
+
+                <i class="far fa-calendar-check"></i>
+
+                Appointment
+
+            </a>
+
+            <a href="journal.html">
+
+                <i class="far fa-book-open"></i>
+
+                Journal
+
+            </a>
+
+            <a href="profile.html">
+
+                <i class="far fa-user"></i>
+
+                My Profile
+
+            </a>
+
+            <a href="settings.html">
+
+                <i class="fas fa-gear"></i>
+
+                Settings
+
+            </a>
+
+            <a id="logoutBtn">
+
+                <i class="fas fa-right-from-bracket"></i>
+
+                Logout
+
+            </a>
+
+        </nav>
+
+    </div>
+
+</aside>
+
+<!--=========================================
+MAIN CONTENT
+==========================================-->
+
+<main class="main-content">
+
+<header class="page-header">
+
+    <div>
+
+        <span class="page-badge">
+
+            😊 Mood Tracker
+
+        </span>
+
+        <h1>
+
+            How are you feeling today?
+
+        </h1>
+
+        <p>
+
+            Every feeling matters. Take a moment to reflect and care for your well-being.
+
+        </p>
+
+    </div>
+
+    <div class="header-card">
+
+        <i class="fas fa-heart"></i>
+
+        <div>
+
+            <h3>
+
+                Your Wellness
+
+            </h3>
+
+            <small>
+
+                Track your emotions every day.
+
+            </small>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!--=========================================
+MOOD TRACKER CARD
+==========================================-->
+
+<section class="glass-card mood-card">
+
+    <div class="section-title">
+
+        <i class="fas fa-heart"></i>
+
+        <h2>
+
+            Select Your Mood
+
+        </h2>
+
+    </div>
+
+    <p class="section-description">
+
+        Choose the mood that best describes how you're feeling today.
+
+    </p>
+
+    <div class="mood-grid">
+
+        <button
+        class="mood-option"
+        data-mood="Very Happy">
+
+            😁
+
+            <span>
+
+                Very Happy
+
+            </span>
+
+        </button>
+
+        <button
+        class="mood-option"
+        data-mood="Happy">
+
+            🙂
+
+            <span>
+
+                Happy
+
+            </span>
+
+        </button>
+
+        <button
+        class="mood-option"
+        data-mood="Neutral">
+
+            😐
+
+            <span>
+
+                Neutral
+
+            </span>
+
+        </button>
+
+        <button
+        class="mood-option"
+        data-mood="Sad">
+
+            😔
+
+            <span>
+
+                Sad
+
+            </span>
+
+        </button>
+
+        <button
+        class="mood-option"
+        data-mood="Very Sad">
+
+            😭
+
+            <span>
+
+                Very Sad
+
+            </span>
+
+        </button>
+
+    </div>
+    <!--=========================================
+MOOD DETAILS
+==========================================-->
+
+<section class="glass-card">
+
+    <div class="section-title">
+
+        <i class="fas fa-pen"></i>
+
+        <h2>
+
+            Tell Us More
+
+        </h2>
+
+    </div>
+
+    <p class="section-description">
+
+        Your response is private and only visible to you.
+
+    </p>
+
+    <!-- Reflection -->
+
+    <div class="form-group">
+
+        <label for="moodNote">
+
+            Reflection (Optional)
+
+        </label>
+
+        <textarea
+            id="moodNote"
+            placeholder="What's on your mind today?">
+        </textarea>
+
+    </div>
+
+    <!-- Stress -->
+
+    <div class="form-group">
+
+        <label>
+
+            Stress Level
+
+        </label>
+
+        <div class="slider-wrapper">
+
+            <span>Low</span>
+
+            <input
+                type="range"
+                id="stressLevel"
+                min="1"
+                max="5"
+                value="3">
+
+            <span>High</span>
+
+        </div>
+
+    </div>
+
+    <!-- Energy -->
+
+    <div class="form-group">
+
+        <label>
+
+            Energy Level
+
+        </label>
+
+        <div class="slider-wrapper">
+
+            <span>Low</span>
+
+            <input
+                type="range"
+                id="energyLevel"
+                min="1"
+                max="5"
+                value="3">
+
+            <span>High</span>
+
+        </div>
+
+    </div>
+
+    <!-- Sleep -->
+
+    <div class="form-group">
+
+        <label for="sleepHours">
+
+            Hours of Sleep
+
+        </label>
+
+        <select id="sleepHours">
+
+            <option value="4">
+                4 Hours
+            </option>
+
+            <option value="5">
+                5 Hours
+            </option>
+
+            <option value="6">
+                6 Hours
+            </option>
+
+            <option value="7" selected>
+                7 Hours
+            </option>
+
+            <option value="8+">
+                8+ Hours
+            </option>
+
+        </select>
+
+    </div>
+
+    <!-- Save -->
+
+    <button
+        id="saveMoodBtn"
+        class="primary-btn">
+
+        <i class="fas fa-heart"></i>
+
+        Save Today's Mood
+
+    </button>
+
+</section>
+
+<!--=========================================
+SUCCESS MESSAGE
+==========================================-->
+
+<div
+id="successPopup"
+class="success-popup">
+
+    <div class="success-card">
+
+        <i class="fas fa-circle-check"></i>
+
+        <h2>
+
+            Mood Saved!
+
+        </h2>
+
+        <p>
+
+            Thank you for checking in today.
+
+            Your response has been saved privately.
+
+        </p>
+
+    </div>
+
+</div>
+<!--=========================================
+MOOD HISTORY
+==========================================-->
+
+<section class="glass-card history-card">
+
+    <div class="section-title">
+
+        <i class="fas fa-clock-rotate-left"></i>
+
+        <h2>
+
+            My Mood History
+
+        </h2>
+
+    </div>
+
+    <p class="section-description">
+
+        Your previous mood check-ins are shown below.
+        Only you can view this history.
+
+    </p>
+
+    <div class="history-filter">
+
+        <button class="filter-btn active">
+
+            All
+
+        </button>
+
+        <button class="filter-btn">
+
+            This Week
+
+        </button>
+
+        <button class="filter-btn">
+
+            This Month
+
+        </button>
+
+    </div>
+
+    <!-- Mood history will be loaded here -->
+
+    <div id="historyContainer">
+
+        <!-- Empty State -->
+
+        <div class="empty-history">
+
+            <i class="fas fa-face-smile"></i>
+
+            <h3>
+
+                No Mood History Yet
+
+            </h3>
+
+            <p>
+
+                Your saved mood entries will appear here.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+BACK TO DASHBOARD
+==========================================-->
+
+<div class="bottom-actions">
+
+    <button
+        id="backDashboard"
+        class="secondary-btn">
+
+        <i class="fas fa-arrow-left"></i>
+
+        Back to Dashboard
+
+    </button>
+
+</div>
+
+<!--=========================================
+LOADING OVERLAY
+==========================================-->
+
+<div id="pageTransition" class="page-transition">
+
+    <div class="transition-card">
+
+        <img
+        src="aboutlogo/lcc logo.jpg"
+        class="transition-logo"
+        alt="LCC Logo">
+
+        <h2>
+
+            LCC BAIS
+
+        </h2>
+
+        <h3>
+
+            Student Wellness Portal
+
+        </h3>
+
+        <p id="transitionText">
+
+            Returning to Dashboard...
+
+        </p>
+
+        <div class="progress-bar">
+
+            <div class="progress-fill"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</main>
+
+<!--=========================================
+JAVASCRIPT
+==========================================-->
+
+<script type="module" src="mood-tracker.js"></script>
+
+</body>
+</html>
